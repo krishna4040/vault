@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: krishna4040.github.io/vault
+  baseUrl: vault.krishnajain.dev
   ignorePatterns:
     - private
     - templates
