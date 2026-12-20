@@ -245,6 +245,10 @@ plugins:
       position: afterBody
       priority: 50
       display: all
+  - source: github:grafanaKibana/quartz-tabsdown
+    enabled: true
+    options: {}
+    order: 10
 layout:
   groups:
     toolbar:

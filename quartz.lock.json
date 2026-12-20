@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "plugins": {
+    "quartz-tabsdown": {
+      "source": "github:grafanaKibana/quartz-tabsdown",
+      "resolved": "https://github.com/grafanaKibana/quartz-tabsdown.git",
+      "commit": "99c049670e72ddd64259c3d2c0918efb20c20af5",
+      "installedAt": "2026-12-20T19:25:22.639Z"
+    }
+  }
+}
