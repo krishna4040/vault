@@ -16,17 +16,14 @@ mode: Full Mode
 ---
 
 # Overview
-
-- \[Name::DSA]
-- \[Description::DSA Preparation]
+- [Name::DSA]
+- [Description::DSA Preparation]
 
 # Roadmap (Syllabus)
-
 **Learning Mentor** → [[DSA Prompt]]
 
 **Sub Goal**
-_Data Structures_:
-
+*Data Structures*:
 - Arrays
 - Strings
 - Linked List
@@ -34,8 +31,7 @@ _Data Structures_:
 - Trees
 - Graphs
 
-_Algorithms_:
-
+*Algorithms*:
 - Sorting
 - Searching
 - Recursion
@@ -52,45 +48,40 @@ _Algorithms_:
 | Mock Interviews        | Outcome | 0       | 4      | Weekly  |
 
 **Definition of Done**
-
-> When I am selected in Google
+>When I am selected in Google
 
 # Resource
-
-````tabs
+~~~~tabs
 ```
 tab: Introduction
-| File | author | created |
-| ---- | ------ | ------- |
-
+```dataview
+table author, created
+from #resource and #introduction 
+where project="DSA"
+sort lecture ASC
+```
 
 tab: Maths
-| File                                                      | author | created          | cover |
-| --------------------------------------------------------- | ------ | ---------------- | ----- |
-| [[Resources/Divisibility.md\|Divisibility]]               | \-     | October 05, 2026 | \-    |
-| [[Resources/GCD & Euclid.md\|GCD & Euclid]]               | \-     | October 05, 2026 | \-    |
-| [[Resources/Modular Arithmatics.md\|Modular Arithmatics]] | \-     | October 05, 2026 | \-    |
-| [[Resources/Factorials.md\|Factorials]]                   | \-     | October 05, 2026 | \-    |
-| [[Resources/Digit Manipulation.md\|Digit Manipulation]]   | \-     | October 06, 2026 | \-    |
-| [[Resources/Fast Exponentation.md\|Fast Exponentation]]   | \-     | October 06, 2026 | \-    |
-
+```dataview
+table author, created, cover
+from #resource and #maths
+where project=[[]]
+sort lecture ASC
+```
 
 tab: Bit Manipulation
-| File                                                              | author | created          |
-| ----------------------------------------------------------------- | ------ | ---------------- |
-| [[Resources/Bit Fundamentals.md\|Bit Fundamentals]]               | \-     | October 01, 2026 |
-| [[Resources/Bit Mask.md\|Bit Mask]]                               | \-     | October 12, 2026 |
-| [[Resources/XOR.md\|XOR]]                                         | \-     | October 12, 2026 |
-| [[Resources/Bit Analysis.md\|Bit Analysis]]                       | \-     | October 12, 2026 |
-| [[Resources/Gray Code.md\|Gray Code]]                             | \-     | October 13, 2026 |
-| [[Resources/Subsets using bit masks.md\|Subsets using bit masks]] | \-     | October 13, 2026 |
-| [[Resources/Bitset and Packed state.md\|Bitset and Packed state]] | \-     | October 13, 2026 |
-
+```dataview
+table author, created
+from #resource and #bits
+where project=[[]]
+sort lecture ASC
+```
 
 tab: Arrays
-| File                                                              | author | created          |
-| ----------------------------------------------------------------- | ------ | ---------------- |
-| [[Resources/Array Fundamentals - I.md\|Array Fundamentals - I]]   | \-     | October 15, 2026 |
-| [[Resources/Array Fundamentals - II.md\|Array Fundamentals - II]] | \-     | October 15, 2026 |
-
-````
+```dataview
+table author, created
+from #resource and #arrays
+where project=[[]]
+sort lecture ASC
+```
+~~~~

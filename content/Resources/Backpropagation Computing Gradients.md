@@ -20,12 +20,9 @@ type: literature
 ---
 
 # Gradients
-
 ![[System/Assets/Pasted image 20250423022451.png]]
-
 ## Gradient w.r.t. OP units
-
-$$$\frac{\delta \mathcal{L}(\theta)}{\delta \hat{y_{i}}}=\frac{\delta(-\log \hat{y_{L}})}{\delta \hat{y_{i}}}=\begin{cases}
+$$\frac{\delta \mathcal{L}(\theta)}{\delta \hat{y_{i}}}=\frac{\delta(-\log \hat{y_{L}})}{\delta \hat{y_{i}}}=\begin{cases}
 -\frac{1}{\hat{y}_{L}} \text{ if i=l} \\
 0 \text{ otherwise}
 \end{cases}=-\frac{\mathbb{1}_{(i=l)}}{\hat{y_{L}}}$$
@@ -126,23 +123,21 @@ $$\nabla_{b_{k}}\mathcal{L}(\theta)=\begin{bmatrix}
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                        | created        |
-| ----------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Backpropagation Pseudo code.md\|Backpropagation Pseudo code]]                                   | April 23, 2025 |
-| [[Resources/Contours Maps.md\|Contours Maps]]                                                               | April 23, 2025 |
-| [[Resources/Momentum based Gradient Descent.md\|Momentum based Gradient Descent]]                           | April 23, 2025 |
-| [[Resources/Stochastic And Mini-Batch Gradient Descent.md\|Stochastic And Mini-Batch Gradient Descent]]     | April 23, 2025 |
-| [[Resources/Introduction To Eigenvalues and Eigenvectors.md\|Introduction To Eigenvalues and Eigenvectors]] | April 23, 2025 |
-
+```dataview
+TABLE created
+FROM #DL
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                                                                      | created        |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Backpropagation (Intuition).md\|Backpropagation (Intuition)]]                                                                                 | April 23, 2025 |
-| [[Resources/Output functions and Loss functions.md\|Output functions and Loss functions]]                                                                 | April 22, 2025 |
-| [[Resources/Learning Paramters of Feedforward Neural Networks (Intuition).md\|Learning Paramters of Feedforward Neural Networks (Intuition)]]             | April 22, 2025 |
-| [[Resources/Feedforward Neural Networks (a.k.a multilayered network of neurons).md\|Feedforward Neural Networks (a.k.a multilayered network of neurons)]] | April 22, 2025 |
-| [[Resources/Representation Power of Multilayer Network of Sigmoid Neurons.md\|Representation Power of Multilayer Network of Sigmoid Neurons]]             | April 21, 2025 |
-
+```dataview
+TABLE created
+FROM #DL
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
@@ -150,4 +145,3 @@ tab: Previous Lectures
 [output unit](https://www.youtube.com/watch?v=JSfRBOWp3Es&list=PLEAYkSg4uSQ1r-2XrJ_GBzzS6I-f8yfRU&index=28)
 [hidden unit](https://youtu.be/MDVVUY-sftQ?si=FvamY_3jUdj6N6Wv)
 [parameters](https://youtu.be/DirgOcmERwA?si=_Q1TlOzrAxSHUczN)
-$$$

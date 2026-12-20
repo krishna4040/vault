@@ -21,24 +21,19 @@ type: literature
 ---
 
 # Authentication
-
 ```mermaid
 flowchart TD
 Authentication --> Stateful & Stateless
 Stateful --> Sessions
 Stateless --> JWT
 ```
-
 # Sessions (Stateful)
-
 ```mermaid
 flowchart LR
 client -->|login| server -->|sessionId in cookie| client
 ```
-
 It is harder to scale server horizontally, as the server saving the session Id may not serve the authenticated request which was earlier served by the server that generated the session Id.
 To solve this we introduced `sticky sessions` in load balancer that ensures the request for a user is served by a server that generates its sessions
-
 ```mermaid
 flowchart LR
 client --> LB --> s
@@ -46,22 +41,16 @@ s@{shape: processes, label: server}
 LB ~~~ C
 C@{shape: text, label: "configured sticky session"}
 ```
-
 Not to configure sticky sessions, we can store the session ids in an in memory database like Redis
-
 ```mermaid
 flowchart LR
 client --> LB --> s --> D
 s@{shape: processes, label: server}
 D@{img: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg, label: Redis}
 ```
-
 But this storage is expensive
-
 # JWTs
-
 JWTs can be stateless or semi stateless
-
 ```mermaid
 sequenceDiagram
     participant User
@@ -106,7 +95,5 @@ sequenceDiagram
 ```
 
 ---
-
 # References
-
-![](https://www.youtube.com/watch?v=j1C8gZkIRKc\&t=3s)
+![](https://www.youtube.com/watch?v=j1C8gZkIRKc&t=3s)

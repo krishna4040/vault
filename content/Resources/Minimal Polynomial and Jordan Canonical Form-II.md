@@ -21,22 +21,18 @@ type: literature
 ---
 
 # JCF transformation
-
 Every Matrix A of order n is similar to a Jordan Canonical Form J s.t.
-$A_{n\times n}=SJS^{-1}$
+$$A_{n\times n}=SJS^{-1}$$
 Where S is the matrix containing the eigen vectors and generalized eigenvectors of A.
-
 ## Generalized Eigenvector
-
 If A is a nXn matrix. a generalized eigenvector of A corresponding to the eigen value lam is a non zero vector x satisfying
-$(A-\lambda I)^{p}x=0$
+$$(A-\lambda I)^{p}x=0$$
 for some positive integer p such that
-$(A-\lambda I)^{p-1}\neq0$
+$$(A-\lambda I)^{p-1}\neq0$$
 i.e.
-$x \epsilon Ker(A-\lambda I)$
------------------------------
-
-$$$B = \begin{bmatrix}
+$$x \epsilon Ker(A-\lambda I)$$
+---
+$$B = \begin{bmatrix}
 1 & 0 & 1 \\
 0 & 1& 1 \\
 0 & 0 & 1
@@ -59,26 +55,23 @@ The J matrix is the sparse matrix or sparse form of A, for any matrix we can con
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                            | created        |
-| ------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Basic Concepts of Calculus-I.md\|Basic Concepts of Calculus-I]]     | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-II.md\|Basic Concepts of Calculus-II]]   | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-III.md\|Basic Concepts of Calculus-III]] | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-IV.md\|Basic Concepts of Calculus-IV]]   | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-V.md\|Basic Concepts of Calculus-V]]     | April 10, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                                            | created        |
-| ------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Minimal Polynomial and Jordan Canonical Form-I.md\|Minimal Polynomial and Jordan Canonical Form-I]]                 | April 08, 2025 |
-| [[Resources/Polar Decomposition.md\|Polar Decomposition]]                                                                       | April 08, 2025 |
-| [[Resources/Gram Schmidt Process.md\|Gram Schmidt Process]]                                                                     | April 05, 2025 |
-| [[Resources/Linear and Multiple Regression-I.md\|Linear and Multiple Regression-I]]                                             | April 04, 2025 |
-| [[Resources/Least Square Approximation and Minimum Normed Solution.md\|Least Square Approximation and Minimum Normed Solution]] | April 04, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=D_PFhnlFfLc&list=PLLy_2iUCG87D1CXFxE-SxCFZUiJzQ3IvE&index=31)
-$$$

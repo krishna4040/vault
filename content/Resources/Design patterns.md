@@ -39,9 +39,9 @@ flowchart BT
 
 ![[System/Assets/nost91ez.bmp]]
 
+  
 The main **principle** of **microservices data management** is that each microservices should manage **its own data,** we can call this principle as a **database-per-service**
-\--- start-multi-column: ID\_6sib
-
+--- start-multi-column: ID_6sib
 ```column-settings
 Number of Columns: 2
 Largest Column: standard
@@ -61,6 +61,10 @@ flowchart TD
 	s3 --> db
 ```
 
+
+
+
+
 Challenges:
 
 - Database scaling is service independent
@@ -71,7 +75,7 @@ Advantage
 - Joining queries
 - Transaction management
 
-\--- column-break ---
+--- column-break ---
 
 ### Database Per Service
 
@@ -107,17 +111,21 @@ flowchart TD
 	s1 -->|❌|db1
 ```
 
+  
+
 Challenges:
 
 - Joining Queries: CQRS
 - Transaction management: SAGA
+
+  
 
 Advantage
 
 - Scaling becomes service dependent
 - Flexibility in choosing multiple databases for different services
 
-\--- end-multi-column
+--- end-multi-column
 
 ## CQRS
 
@@ -131,8 +139,7 @@ Segregate Command i.e. Create Update Delete from Read operation, by using a comm
 
 > Sequencing of Transaction
 
-\--- start-multi-column: ID\_cpv6
-
+--- start-multi-column: ID_cpv6
 ```column-settings
 Number of Columns: 2
 Largest Column: standard
@@ -142,14 +149,13 @@ Largest Column: standard
 
 ![[System/Assets/ueslfuvf.bmp]]
 
-\--- column-break ---
+--- column-break ---
 
 ### Orchrestration
 
 ![[System/Assets/9q28e4d8.bmp]]
 
-\--- end-multi-column
+--- end-multi-column
 
 # Resources
-
 [[Monolith vs Microservices]]

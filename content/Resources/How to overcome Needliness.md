@@ -14,6 +14,5 @@ To become non-needy, a man must develop self-respect, a healthy sense of boundar
 
 But there is a shortcut. And that shortcut is to objectify women, to treat them as objects or trophies to be accumulated or paraded around for others.
 
----
-
+----
 # Connections

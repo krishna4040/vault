@@ -22,12 +22,9 @@ type: literature
 ---
 
 # Continuous Distributions
-
 ## Uniform Distribution
-
-A RV X has uniform distribution and it is reffered to as a CURV, denoted as X ~ $U[a,b]$ if and only if its prob density is given by
-
-$$$u(x;a,b)=\begin{cases}
+A RV X has uniform distribution and it is reffered to as a CURV, denoted as X \~ $U[a,b]$ if and only if its prob density is given by
+$$u(x;a,b)=\begin{cases}
 \frac{1}{b-a}; a<x<b \\
 0; otherwise
 \end{cases}$$
@@ -44,7 +41,7 @@ where $\lambda > 0$
 - mean → $E[X]=\lambda$
 - variance → $V[X]=\lambda^{2}$
 ## Normal (Gaussian) Distribution
-A CRV X is said to follow a normal distribution, denoted as X ~ $N(\mu,\sigma^{2})$ if its pdf id given as,
+A CRV X is said to follow a normal distribution, denoted as X \~ $N(\mu,\sigma^{2})$ if its pdf id given as,
 $$f(x)=\frac{1}{\sqrt{ 2\pi\sigma }}\exp\left[ -\frac{1}{2} (\frac{x-\mu}{\sigma})^{2} \right]$$
 where,
 $$\sigma> 0, -\infty<x,\mu<\infty$$
@@ -60,22 +57,23 @@ $$\sigma> 0, -\infty<x,\mu<\infty$$
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                          | created        |
-| ------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Joint probability distribution and covariance.md\|Joint probability distribution and covariance]] | April 18, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                        | created        |
-| ------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Discrete probability distributions.md\|Discrete probability distributions]]     | April 18, 2025 |
-| [[Resources/Expectation and Variance.md\|Expectation and Variance]]                         | April 18, 2025 |
-| [[Resources/Bayes' theorem and Random variables.md\|Bayes' theorem and Random variables]]   | April 18, 2025 |
-| [[Resources/Review on Probability.md\|Review on Probability]]                               | April 18, 2025 |
-| [[Resources/Newton's and Penalty function method.md\|Newton's and Penalty function method]] | April 17, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=cWeICjN9Gyw)
-$$$

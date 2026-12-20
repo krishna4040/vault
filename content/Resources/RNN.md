@@ -20,26 +20,23 @@ type: literature
 ---
 
 # What is RNN
-
 # Applications
-
 # Back Propogation through time
-
 # Vanishing and Exploding Gradients
-
 # Truncated BPTT
-
 # LSTM and GRU
 
 ---
-
 # Follow up
-
-````tabs
+`````tabs
 tab: Next Lectures
-| File | created |
-| ---- | ------- |
-
+```dataview
+TABLE created
+FROM #
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
 ```dataview
 TABLE created
@@ -48,10 +45,7 @@ where lecture < this.lecture
 SORT lecture DESC
 LIMIT 5
 ```
-````
-
+`````
 ---
-
 # References
-
 undefined

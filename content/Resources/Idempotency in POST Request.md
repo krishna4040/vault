@@ -16,10 +16,10 @@ cover:
 type: literature
 ---
 
-## Idempotency VS Concurrency
 
-> [!Idempotency]
-> Help us to take care of duplicate Request
+## Idempotency VS Concurrency
+>[!Idempotency]
+>Help us to take care of duplicate Request
 
 ```mermaid
 flowchart LR
@@ -27,6 +27,7 @@ service((service))
 user1 -->|original| service
 user1 -->|duplicate| service
 ```
+
 
 > [!Concurrency]
 > Accessing a service at a same time
@@ -40,9 +41,8 @@ flowchart TD
 ```
 
 ## What is Idempotency?
-
 > [!Defination]
-> It enables client to safely **Retry** an operation without worrying about the side effect of operation can cause.
+> It enables client to safely __Retry__ an operation without worrying about the side effect of operation can cause.
 
 By default GET, PUT, DELETE methods are Idempotent in nature, but POST method is not Idempotent.
 
@@ -55,19 +55,16 @@ By default GET, PUT, DELETE methods are Idempotent in nature, but POST method is
 		client -->>server: PAY10 (Duplicate)
 		client -->>server: PAY10 (Duplicate)
 ```
-
 ### Side Effects
-
 > How duplicate can come?
 
-\--- start-multi-column: ID\_0daj
-
+--- start-multi-column: ID_0daj
 ```column-settings
 Number of Columns: 2
 Largest Column: standard
 ```
 
-**Sequential**
+__Sequential__
 Duplicate request occur due to original request timeout
 
 ```mermaid
@@ -78,9 +75,9 @@ client ->>server: POST(original)
 client ->>server: POST(duplicate)
 ```
 
-\--- column-break ---
+--- column-break ---
 
-**Parallel**
+__Parallel__
 Requests coming at the same time
 
 ```mermaid
@@ -93,22 +90,19 @@ client ->>server: POST(Retry)
 server ->>-client: Action completed
 ```
 
-\--- end-multi-column
+--- end-multi-column
 
 ## Approach for Idempotency Handling
-
 > Using Idempotency Key??
 
-> \[!Idempotency key]
+> [!Idempotency key]
 > It is a Unique id UUID
 
 Agreement with the client
-
 1. Client should generate the IK
 2. For each operation new TK should be generated
 
 ## Flow
-
 ```mermaid
 flowchart TD
 	client@{shape: win-pane}
@@ -141,10 +135,8 @@ flowchart TD
 ```
 
 ### Follow up ques?
-
 1. For parallel requests coming we utilize concept of critical section and mutual exclusion using some setx, mutex
 2. In case of distributed service -> using caching
-
 ```mermaid
 	flowchart LR
 	cache((IK cache DB))
@@ -158,3 +150,4 @@ flowchart TD
 	s3 --> db3
 	db1 -.sync.-> db2 -.sync.-> db3
 ```
+

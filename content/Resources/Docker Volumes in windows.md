@@ -15,7 +15,5 @@ On Windows 10 + WSL 2, Docker volumes are located here (type in the Windows file
 Docker v26.1.4: `\\wsl$\docker-desktop\mnt\docker-desktop-disk\data\docker\volumes`
 
 ---
-
 # References
-
 https://stackoverflow.com/questions/43181654/locating-data-volumes-in-docker-desktop-windows

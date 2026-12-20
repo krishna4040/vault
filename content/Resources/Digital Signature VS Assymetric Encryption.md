@@ -15,9 +15,10 @@ cover:
 type: literature
 ---
 
-| **Feature**              | **Encryption**               | **DS**                   |
+
+| __Feature__              | __Encryption__               | __DS__                   |
 | ------------------------ | ---------------------------- | ------------------------ |
-| **Goal**                 | Confidentiality              | Authentication           |
-| **Key used by sender**   | Receivers Public key         | senders private key      |
-| **Key used by receiver** | receivers private key        | senders public key       |
-| **Visibility**           | hidden only receiver can see | public anyone can verify |
+| __Goal__                 | Confidentiality              | Authentication           |
+| __Key used by sender__   | Receivers Public key         | senders private key      |
+| __Key used by receiver__ | receivers private key        | senders public key       |
+| __Visibility__           | hidden only receiver can see | public anyone can verify |

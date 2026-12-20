@@ -22,23 +22,21 @@ type: literature
 ---
 
 # PCA
-
 For samples x1,x2,...,xn we have mean defined as
 **Mean**
-$Mean=\mu=\frac{1}{n}\sum_{i=1}^{n}x_{i}$
+$$Mean=\mu=\frac{1}{n}\sum_{i=1}^{n}x_{i}$$
 **Standarad deviation**
-$\sigma=\sqrt{ \frac{1}{n}\sum_{i=1}^{n}(x_{i}-\mu)^{2} }$
+$$\sigma=\sqrt{ \frac{1}{n}\sum_{i=1}^{n}(x_{i}-\mu)^{2} }$$
 **Covariance**
 It is a measure of how two variables change together
-$\Sigma_{XY}=\frac{1}{n}\sum_{i=1}^{n}(x_{i}-\mu_{x})(y_{i}-\mu_{y})^{T}$
-_Covariance > 0_: Two variables are changing in same direction
-_Covariance < 0_: Two variables are changing in opposite direction
-_Covariance=0_: Two variables are independent of each other
+$$\Sigma_{XY}=\frac{1}{n}\sum_{i=1}^{n}(x_{i}-\mu_{x})(y_{i}-\mu_{y})^{T}$$
+*Covariance > 0*: Two variables are changing in same direction
+*Covariance < 0*: Two variables are changing in opposite direction
+*Covariance=0*: Two variables are independent of each other
 
 **Covariance Matrix**
 For a k-dimensional dataset {X1, X2, ..., Xk} the covariance matrix is defined as
-
-$$$\Sigma=\begin{bmatrix}
+$$\Sigma=\begin{bmatrix}
 \sigma_{X_{1}}^{2} & \Sigma_{X_{1}X_{2}} & \dots & \Sigma_{X_{1}X_{k}} \\
 \Sigma_{X_{1}X_{2}} & \sigma_{X_{2}}^{2} & \dots& \Sigma_{X_{2}X_{k}} \\
 . & . & . & . \\
@@ -57,26 +55,23 @@ The principal components are the eigen vectors of the covariance matrix of the d
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                                            | created        |
-| ------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/PCA  Derivation and Examples.md\|PCA  Derivation and Examples]]                                                     | April 02, 2025 |
-| [[Resources/Linear Discriminant Analysis.md\|Linear Discriminant Analysis]]                                                     | April 02, 2025 |
-| [[Resources/Least Square Approximation and Minimum Normed Solution.md\|Least Square Approximation and Minimum Normed Solution]] | April 04, 2025 |
-| [[Resources/Linear and Multiple Regression-I.md\|Linear and Multiple Regression-I]]                                             | April 04, 2025 |
-| [[Resources/Gram Schmidt Process.md\|Gram Schmidt Process]]                                                                     | April 05, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                              | created        |
-| --------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Low Rank Approximations.md\|Low Rank Approximations]]                 | April 02, 2025 |
-| [[Resources/Singular Value Decomposition.md\|Singular Value Decomposition]]       | April 02, 2025 |
-| [[Resources/Spectral Decomposition.md\|Spectral Decomposition]]                   | April 02, 2025 |
-| [[Resources/Special matrices and Properties.md\|Special matrices and Properties]] | April 02, 2025 |
-| [[Resources/Eigenvalues and Eigenvectors.md\|Eigenvalues and Eigenvectors]]       | April 02, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 ---
 # References
 
 ![](https://www.youtube.com/watch?v=qZPUBPLMtmo)
-$$$

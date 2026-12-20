@@ -18,13 +18,11 @@ priority: 3
 ---
 
 # Overview
-
-- \[Name::undefined]
-- \[Description::undefined]
-- \[Project Type::{{Type}}]
+- [Name::undefined]
+- [Description::undefined]
+- [Project Type::{{Type}}]
 
 # Roadmap (Syllabus)
-
 Detailed Roadmap
 
 **Milestones**
@@ -38,7 +36,12 @@ Detailed Roadmap
 | API response    | Outcome | 100ms   | 10ms          | monthly |
 
 **Definition of Done**
-
 > When this project is considered complete?
 
 # Resources
+
+
+
+
+
+

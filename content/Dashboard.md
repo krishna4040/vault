@@ -13,7 +13,6 @@ banner_icon: 🏠
 ---
 
 # Areas
-
 ```datacards
 table cover, priority
 from #area and !#template
@@ -22,38 +21,29 @@ sort priority asc
 // Settings
 imageProperty: cover
 ```
-
 # Templates
-
 - [[System/Templates/Resource.md|Resource]]
 - [[System/Templates/Projects.md|Projects]]
 - [[System/Templates/Meeting note.md|Meeting note]]
 - [[System/Templates/Lecture.md|Lecture]]
-- [[System/Templates/DSA.md|DSA]]
 - [[System/Templates/Inbox.md|Inbox]]
 - [[System/Templates/Freelance.md|Freelance]]
+- [[System/Templates/DSA.md|DSA]]
 - [[System/Templates/Areas.md|Areas]]
 
 # Vault Info
-
 - 🗄️ Recent file updates
-
-- [[Resources/Divisibility|Divisibility]]
-
-- [[Resources/GCD & Euclid|GCD & Euclid]]
-
-- [[Resources/Gray Code|Gray Code]]
-
-- [[Resources/Subsets using bit masks|Subsets using bit masks]]
-
-- 🔖 Tagged:  favorite
-
+ - [[Projects/Japanese|Japanese]]
+ - [[Resources/Verb Conjugation|Verb Conjugation]]
+ - [[Resources/Particles|Particles]]
+ - [[Resources/Numbers|Numbers]]
+- 🔖 Tagged:  favorite 
+ 
 - 〽️ Stats
-  - File Count:
-  - Personal recipes:
+	-  File Count: 
+	-  Personal recipes: 
 
 # Contributions
-
 ```contributionGraph
 graphType: month-track
 dateRangeValue: 180

@@ -19,7 +19,7 @@ cover:
 type: literature
 ---
 
-# SVD and LRA ~ Implementation
+# SVD and LRA \~ Implementation
 
 ```python
 import numpy as np
@@ -52,7 +52,6 @@ print(np.dot(np.dot(u,sigma),vh)) ## Rank 2 approximation of given matrix A
 ```
 
 # LRA for image processing
-
 ```python
 import numpy as np
 import pandas as pd
@@ -94,36 +93,30 @@ plt.imshow(reconst_img_5)
 ```
 
 ---
-
 # Related
 
----
 
+---
 # Follow up
-
-```tabs
+`````tabs
 tab: Next Lectures
-| File                                                                                                                            | created        |
-| ------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Principal Component Analysis - I.md\|Principal Component Analysis - I]]                                             | April 02, 2025 |
-| [[Resources/PCA  Derivation and Examples.md\|PCA  Derivation and Examples]]                                                     | April 02, 2025 |
-| [[Resources/Linear Discriminant Analysis.md\|Linear Discriminant Analysis]]                                                     | April 02, 2025 |
-| [[Resources/Least Square Approximation and Minimum Normed Solution.md\|Least Square Approximation and Minimum Normed Solution]] | April 04, 2025 |
-| [[Resources/Linear and Multiple Regression-I.md\|Linear and Multiple Regression-I]]                                             | April 04, 2025 |
-
-tab: Previous Lectures
-| File                                                                              | created        |
-| --------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Low Rank Approximations.md\|Low Rank Approximations]]                 | April 02, 2025 |
-| [[Resources/Singular Value Decomposition.md\|Singular Value Decomposition]]       | April 02, 2025 |
-| [[Resources/Spectral Decomposition.md\|Spectral Decomposition]]                   | April 02, 2025 |
-| [[Resources/Special matrices and Properties.md\|Special matrices and Properties]] | April 02, 2025 |
-| [[Resources/Eigenvalues and Eigenvectors.md\|Eigenvalues and Eigenvectors]]       | April 02, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
 ```
-
+tab: Previous Lectures
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
+`````
 ---
-
 # References
 
 ![](https://www.youtube.com/watch?v=zHTe9ehehX8)

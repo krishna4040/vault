@@ -28,7 +28,7 @@ type: literature
 
 Earlier req of Krishna was served by db1, now on scaling up or down the req for krishna may not be served by same database node in which his information is stored as the load balancer mod hash function changes as
 
-$f(k) = k \% n$
+$$f(k) = k \% n$$
 
 where n is the number of nodes it needs to balance load, so the currently serving node needs to request krishna’s data from the one having it, this is known as **Rebalancing**
 
@@ -64,19 +64,25 @@ flowchart TD
 
 > It solves the problem of Dynamic hash function by reducing rebalancing to
 
-$1/n \% (keys)$
+$$1/n \% (keys)$$
 
 ## Working
 
 ![[System/Assets/q289wjla.bmp]]
 
+  
+
 The **clockwise traversal** of the ring corresponds to the increasing order of location addresses, so each request can be served by the server node that first appears while traversing clockwise.
 
 ![[System/Assets/j8n4q61v.bmp]]
 
+  
+
 Let’s say we have 5 nodes in the ring and say node 3 fails, then the range of the next server node widens and any request coming in all of this range, goes to the new server node. This shows that due to use of consistent hashing only a small portion of keys are affected
 
 ![[System/Assets/yfxld9f9.bmp]]
+
+  
 
 # Challenge
 

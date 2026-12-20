@@ -21,13 +21,11 @@ type: literature
 ---
 
 # Quadratic form
-
-Let $A\epsilon R^{n\times n}$
-be a symmetric matrix. The expression $q(X)=X^{T}AX$ is called Quadratic form associated with matrix A
+Let $$A\epsilon R^{n\times n}$$
+be a symmetric matrix. The expression $$q(X)=X^{T}AX$$ is called Quadratic form associated with matrix A
 
 **Example**
-
-$$$A=\begin{bmatrix}
+$$A=\begin{bmatrix}
 1 & -1 & 2 \\
 -1 & 3 & 1 \\
 2 & 1 & 4
@@ -72,27 +70,24 @@ The isocontour of q(X)=X^T AX are *ellipsoids* s.t. the axes points in the direc
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                | created        |
-| ----------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Spectral Decomposition.md\|Spectral Decomposition]]                     | April 02, 2025 |
-| [[Resources/Singular Value Decomposition.md\|Singular Value Decomposition]]         | April 02, 2025 |
-| [[Resources/Low Rank Approximations.md\|Low Rank Approximations]]                   | April 02, 2025 |
-| [[Resources/Principal Component Analysis - I.md\|Principal Component Analysis - I]] | April 02, 2025 |
-| [[Resources/PCA  Derivation and Examples.md\|PCA  Derivation and Examples]]         | April 02, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                        | created        |
-| ----------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Eigenvalues and Eigenvectors.md\|Eigenvalues and Eigenvectors]]                                 | April 02, 2025 |
-| [[Resources/Orthogonal Complement and Projection Mapping.md\|Orthogonal Complement and Projection Mapping]] | March 31, 2025 |
-| [[Resources/Norms and Spaces.md\|Norms and Spaces]]                                                         | March 31, 2025 |
-| [[Resources/Linear Transformations.md\|Linear Transformations]]                                             | March 30, 2025 |
-| [[Resources/Basis and Dimension.md\|Basis and Dimension]]                                                   | March 30, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 
 ![](https://www.youtube.com/watch?v=Scs9rp7SMfQ)
-$$$

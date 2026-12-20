@@ -31,7 +31,7 @@ Here are some key benefits of using Dependabot:
 
 Follow the steps above to set up Dependabot in your project:
 
-### 1. Enable Dependabot for Your Repository
+### 1\. Enable Dependabot for Your Repository
 
 To begin using Dependabot, navigate to the repository where you want to enable it:
 
@@ -41,7 +41,7 @@ To begin using Dependabot, navigate to the repository where you want to enable i
 
 Once enabled, Dependabot will begin monitoring your project for dependency updates and security vulnerabilities.
 
-### 2. Add a Dependabot Configuration File
+### 2\. Add a Dependabot Configuration File
 
 To customize how Dependabot operates, you can create a configuration file (`dependabot.yml`). This file defines which dependencies Dependabot should monitor and how often it should check for updates.
 
@@ -51,7 +51,7 @@ Here’s how to create the `dependabot.yml` file:
 2. Create a new folder called `.github`.
 3. Inside the `.github` folder, create a file named `dependabot.yml`.
 
-Now, let’s configure it. Below is an example of a `dependabot.yml` file for a JavaScript project:
+Now, let’s configure it. Below is an example of a `dependabot.yml` file for a JavaScript project:  
 
 ```
 version: 2
@@ -72,26 +72,26 @@ updates:
 - `schedule`: Choose Dependabot’s update check frequency (daily, weekly, or monthly).
 - `ignore`: List any dependencies you want Dependabot to skip for updates.
 
-### 3. Configure Additional Settings (Optional)
+### 3\. Configure Additional Settings (Optional)
 
 Dependabot also allows you to configure additional settings:
 
 - **Versioning Rules**: You can specify versioning constraints to control which versions of a dependency should be updated.
 - **Security Updates Only**: If you only want Dependabot to notify you of security-related updates, you can configure it to create PRs exclusively for security vulnerabilities.
 
-For example, to restrict Dependabot to only update dependencies with security vulnerabilities, you can add the following to your configuration file:
+For example, to restrict Dependabot to only update dependencies with security vulnerabilities, you can add the following to your configuration file:  
 
 ```
 security-updates-only: true
 ```
 
-### 4. Reviewing and Merging Pull Requests
+### 4\. Reviewing and Merging Pull Requests
 
 Once Dependabot detects an available update, it will automatically open a pull request. The PR will include information about the update, such as the version number and a summary of changes. You can review the changes, run your tests, and merge the PR if everything looks good.
 
 You can also configure automatic merging for Dependabot PRs by enabling the auto-merge feature in your repository settings or through your Dependabot configuration.
 
-### 5. Monitor and Manage Dependabot Activity
+### 5\. Monitor and Manage Dependabot Activity
 
 You can monitor all of Dependabot’s activity and updates through the GitHub **Security** tab. It will provide an overview of open PRs, dependency updates, and security alerts. You can also configure notifications to receive alerts directly in your GitHub dashboard.
 

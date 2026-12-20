@@ -18,32 +18,29 @@ cover:
 type: literature
 ---
 
-> Desirable property of distributed systems with replicated data
+ >Desirable property of distributed systems with replicated data
 
-\--- start-multi-column: ID\_xqwq
-
+--- start-multi-column: ID_xqwq
 ```column-settings
 Number of Columns: 3
 Largest Column: standard
 ```
-
 Consistency
 ![[System/Assets/osl0x5dc.bmp]]
 
-\--- column-break ---
+--- column-break ---
 
 Availability
 ![[System/Assets/cuzpkjyt.bmp]]
 
-\---column-break---
+---column-break---
 
 Partial Tolerance
 ![[System/Assets/pvo3qh18.bmp]]
 
-\--- end-multi-column
+--- end-multi-column
 
 ---
-
 # Trade offs
 
 All distributed system can have at most two capabilities

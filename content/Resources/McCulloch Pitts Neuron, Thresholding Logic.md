@@ -19,11 +19,9 @@ type: literature
 ---
 
 # MCP Neuron
-
 ![[System/Assets/Pasted image 20250419020730.png]]
-$g(x_{1},x_{2},\dots,x_{n})=g(x)=\sum_{i=1}^{n}x_{i}$
-
-$$$y=fog(x)=\begin{cases}
+$$g(x_{1},x_{2},\dots,x_{n})=g(x)=\sum_{i=1}^{n}x_{i}$$
+$$y=fog(x)=\begin{cases}
 1 \text{ if } g(x) \geq \theta \\
 0 \text{ if } g(x) \leq \theta
 \end{cases}$$
@@ -37,22 +35,23 @@ Linear seprability: there exists a line/plane/hyperplane such that all inputs wh
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                                          | created        |
-| ----------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Perceptrons.md\|Perceptrons]]                                                                                     | April 19, 2025 |
-| [[Resources/Perceptron Learning Algorithm.md\|Perceptron Learning Algorithm]]                                                 | April 19, 2025 |
-| [[Resources/Proof of Convergence of Perceptron Learning Algorithm.md\|Proof of Convergence of Perceptron Learning Algorithm]] | April 19, 2025 |
-| [[Resources/Linearly Separable Boolean Functions.md\|Linearly Separable Boolean Functions]]                                   | April 19, 2025 |
-| [[Resources/Representation Power of a Network of Perceptrons.md\|Representation Power of a Network of Perceptrons]]           | April 19, 2025 |
-
+```dataview
+TABLE created
+FROM #DL
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                          | created        |
-| --------------------------------------------- | -------------- |
-| [[Resources/History Of DL.md\|History Of DL]] | April 15, 2025 |
-
+```dataview
+TABLE created
+FROM #DL
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=6XhSJbfT1pk)
-$$$

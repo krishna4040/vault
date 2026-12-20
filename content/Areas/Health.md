@@ -13,18 +13,15 @@ priority: 1
 ---
 
 # Overview
-
-- \[Name::Health]
-- \[Description::Track all health releated stuff here]
+- [Name::Health]
+- [Description::Track all health releated stuff here]
 
 # Goals / Outcomes
 
 **Purpose (Primary Goal)**
-
 > I want to live life on my maximum potential, not only physically but also mentally, I consume so much information online, I’ll have to document everything.
 
 **Sub Goal**
-
 - [ ] {{GOAL1}}
 - [ ] {{GOAL2}}
 - [ ] {{GOAL3}}
@@ -36,6 +33,5 @@ priority: 1
 |        |      |         |        |         |
 
 # Projects
-
 | File | Status | Priority |
 | ---- | ------ | -------- |

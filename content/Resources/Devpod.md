@@ -16,8 +16,7 @@ type: literature
 ---
 
 # What is Devpod?
-
-DevPod uses the [open `devcontainer.json` standard](https://containers.dev/) to allow users to customize their development containers.
+DevPod uses the [open `devcontainer.json` standard](https://containers.dev/) to allow users to customize their development containers. 
 Development containers are Docker containers that provide a user with a fully featured development environment. so they are stored in as container in local machine
 Within DevPod, this container is created based on the underlying provider either locally, in a remote virtual machine or even in a Kubernetes cluster.
 

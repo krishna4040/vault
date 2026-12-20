@@ -37,7 +37,6 @@ type: literature
 | Leverage                 | $Leverage=\frac{Assets}{Equity}$                                                                                |
 | Financial Intermediation | institution that stands between lender and borrower, banks                                                      |
 |                          |                                                                                                                 |
-
 # Interest and Inflation
 
 ## First Principles
@@ -45,13 +44,10 @@ type: literature
 | if FV and PV are known       | we can define interest rate as $r=\frac{FV-PV}{Pv}$                                               |
 | ---------------------------- | ------------------------------------------------------------------------------------------------- |
 | if interest rate is provided | we can find<br>- $Interest = PV\times r$<br>- $G=(1+r)$<br>- $FV=PV\times G$<br>- $D=\frac{1}{G}$ |
-
 > [!important]
->
 > $$
 > rate/time \uparrow \implies Growth\uparrow \implies Discounting\downarrow \implies PV\downarrow
 > $$
-
 ## Sequence of Returns
 
 If we have collection of rate of interest over different periods $r_{i}\in R$
@@ -59,22 +55,16 @@ then if
 [[Growth, Compuding & Rates#^c4861b]]
 
 ## Real and Nominal rates
-
 $$
 G_{real}=\frac{G_{nominal}}{1+\pi}
 $$
-
 > [!warning] Approximation
->
 > $$
 > r_{real}\approx r_{nomianl}-\pi
 > $$
-
 # Financial Intermediation
-
 It is an institution that stands between lender and borrower. `Banks`
 Its functions are
-
 - pooling funds
 - evaluating borrowers
 - processing payments

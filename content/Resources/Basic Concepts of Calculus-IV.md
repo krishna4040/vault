@@ -21,10 +21,8 @@ type: literature
 ---
 
 # Jacobian
-
 The Jacobian of f:Rn->Rm is a matrix of first order partial derivatives, given as
-
-$$$J_{f}=\begin{bmatrix}
+$$J_{f}=\begin{bmatrix}
 \frac{\delta f_{1}}{\delta x_{1}} & \frac{\delta f_{1}}{\delta x_{2}} & \dots & \frac{\delta f_{1}}{\delta x_{n}} \\
 \frac{\delta f_{2}}{\delta x_{1}} & \frac{\delta f_{2}}{\delta x_{2}} & \dots & \frac{\delta f_{2}}{\delta x_{n}} \\
 . & . & \dots & . \\
@@ -64,26 +62,23 @@ In such case, the Hessian matrix becomes a symmetric matrix
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                  | created        |
-| ------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Basic Concepts of Calculus-V.md\|Basic Concepts of Calculus-V]]           | April 10, 2025 |
-| [[Resources/Convex Sets and Functions.md\|Convex Sets and Functions]]                 | April 10, 2025 |
-| [[Resources/Properties of convex functions-I.md\|Properties of convex functions-I]]   | April 10, 2025 |
-| [[Resources/Properties of Convex functions-II.md\|Properties of Convex functions-II]] | April 15, 2025 |
-| [[Resources/Introduction to Optimization.md\|Introduction to Optimization]]           | April 16, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                              | created        |
-| ----------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Basic Concepts of Calculus-III.md\|Basic Concepts of Calculus-III]]                                   | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-II.md\|Basic Concepts of Calculus-II]]                                     | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-I.md\|Basic Concepts of Calculus-I]]                                       | April 09, 2025 |
-| [[Resources/Minimal Polynomial and Jordan Canonical Form-II.md\|Minimal Polynomial and Jordan Canonical Form-II]] | April 09, 2025 |
-| [[Resources/Minimal Polynomial and Jordan Canonical Form-I.md\|Minimal Polynomial and Jordan Canonical Form-I]]   | April 08, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=NMCom1iSIkQ&list=PLLy_2iUCG87D1CXFxE-SxCFZUiJzQ3IvE&index=36)
-$$$

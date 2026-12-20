@@ -15,18 +15,15 @@ priority: 3
 ---
 
 # Overview
-
-- \[Name::Self Improvement]
-- \[Description::Communication, Fashion, lifestyle, Dating, Habit, Food, Skin Care, Humor, Poetry, Dancing]
+- [Name::Self Improvement]
+- [Description::Communication, Fashion, lifestyle, Dating, Habit, Food, Skin Care, Humor, Poetry, Dancing]
 
 # Goals / Outcomes
 
 **Purpose (Primary Goal)**
-
 > Why This Exists?
 
 **Sub Goal**
-
 - [ ] Communication and phycology
 - [ ] Learn new languages
 - [ ] Improve Dating life
@@ -38,10 +35,7 @@ priority: 3
 | Metric | Type | Current | Target | Cadence |
 | ------ | ---- | ------- | ------ | ------- |
 |        |      |         |        |         |
-
 # Projects
-
-| File                                         | Status   | Priority |
-| -------------------------------------------- | -------- | -------- |
-| [[Projects/Meta Learning.md\|Meta Learning]] | active   | 3        |
-| [[Projects/Japanese.md\|Japanese]]           | inactive | 3        |
+| File                                         | Status | Priority |
+| -------------------------------------------- | ------ | -------- |
+| [[Projects/Meta Learning.md\|Meta Learning]] | active | 3        |

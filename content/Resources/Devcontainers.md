@@ -17,12 +17,10 @@ type: literature
 
 ![[System/Assets/WhatsApp Image 2025-01-09 at 00.27.00_fdc88727.jpg]]
 
-# Connected Ideas
-
+# Connected Ideas 
 [[Kubernetes]]
 
 # References
-
 https://github.com/devcontainers/spec
 https://containers.dev/
 ![](https://www.youtube.com/watch?v=dihfA7Ol6Mw)

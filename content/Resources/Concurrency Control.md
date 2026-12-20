@@ -17,16 +17,13 @@ type: literature
 ---
 
 # Concurrency
-
-_Scenario_ -> Many concurrent request tries to book same movie threatre seat
-
+*Scenario* -> Many concurrent request tries to book same movie threatre seat
 ```mermaid
 block-beta
 columns 4
 id["ID: 10"]:2
 status["Status: Free"]:2
 ```
-
 ```python
 Read Seat Row with ID: 10
 # critical section
@@ -35,12 +32,10 @@ if Free:
 	update the DB
 ```
 
-Concurrency -> **Multiple request trying to access single resource**
+Concurrency -> __Multiple request trying to access single resource__
 
 ## Solutions
-
 ### SYNCHRONIZED BLOCK
-
 ```python
 synchronized {
 	Read Seat Row with ID: 10
@@ -50,7 +45,6 @@ synchronized {
 		update the DB
 }
 ```
-
 This will allow only one request in the critical section
 This can work where single process(with multiple threads), will this work for distributed systems, (for multiple processes)?
 
@@ -67,20 +61,15 @@ t3 --->|request 3| LB
 ```
 
 ## Distributed Concurrency Control
-
 ### Some Important stuff
-
-#### Usage of Transaction
-
+#### Usage of Transaction 
 Transaction helps to acheive integrity, means it helps us to avoid inconsistency in our database
-
 #### DB Locking
-
 No other transactions updated the locked rows
 Types of shared locks
 
-1. **Shared lock** is known as read lock, only read can happen, it restrict any other transaction to update or write on the locked record or row
-2. **Exclusive lock** neither allows reading or writing on the record via any transaction
+1. __Shared lock__ is known as read lock, only read can happen, it restrict any other transaction to update or write on the locked record or row
+2. __Exclusive lock__ neither allows reading or writing on the record via any transaction
 
 | Lock Type            | Another Shared lock | Another Exclusive lock |
 | -------------------- | ------------------- | ---------------------- |
@@ -88,7 +77,6 @@ Types of shared locks
 | Have Exclusive locks | No                  | No                     |
 
 #### Isolation Level
-
 In ACID property, isolation signifies that even in multiple parallel transactions taking place each transaction feels to be proceeding as isolated transaction or alone or on itself
 This tells how much concurrency our system can handle
 There are four types of Isolation level
@@ -101,7 +89,6 @@ There are four types of Isolation level
 | Serialozable     | no                  | no                           | no                    |
 
 ##### Dirty Read
-
 If Transaction-A is reading the data which is writing by Transaction-B and not yet even committed, if Transaction-B does the rollback then whatever data read by Transaction-A is known as dirty read
 
 | Timeline | TransactionA                   | TransactionB                     | DB                   |
@@ -113,30 +100,28 @@ If Transaction-A is reading the data which is writing by Transaction-B and not y
 | T5       | rollback                       | commit                           | id:1, status: free   |
 
 ##### Non Repeatable read
-
 When a transaction reads a same record and gets different value due to some other transaction updating the resource is known as non repeatable read problem
 
 ##### Phantom read
-
 if a transaction performs same query multiple times and get different records due to some concurrent transactions
+
 
 | Isolation level  | Locking strategy                                                                                                                                                           | Problems    | Consistency | uses                    | Concurrency control strategy |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- | ----------- | ----------------------- | ---------------------------- |
 | Read uncommitted | No lock is required                                                                                                                                                        | DR, NPR, PR | Very high   | Read heavy applications | optimistic                   |
-| Read committed   | **read**: while reading it puts a shared lock and releases as soon as read is done **write**: exclusive lock acwuired and keep till end of transaction                     | NPR, PR     | High        |                         | optimistic                   |
-| Repeatable Read  | **read**: shared lock aquired and released at end of transaction **write**: exclusive lock aquired and released at end of transaction                                      | PR          | Low         |                         | pessimistic                  |
-| Searealize       | same as **Repeatable Read** + apply **range lock** and release at end of transaction: put lock on the records it is querying, so no records are added or updated the query | Nil         | Least       |                         | pessimistic                  |
+| Read committed   | __read__: while reading it puts a shared lock and releases as soon as read is done __write__: exclusive lock acwuired and keep till end of transaction                     | NPR, PR     | High        |                         | optimistic                   |
+| Repeatable Read  | __read__: shared lock aquired and released at end of transaction __write__: exclusive lock aquired and released at end of transaction                                      | PR          | Low         |                         | pessimistic                  |
+| Searealize       | same as __Repeatable Read__ + apply __range lock__ and release at end of transaction: put lock on the records it is querying, so no records are added or updated the query | Nil         | Least       |                         | pessimistic                  |
 
 Based upon DB, there is a default for every DB, if no isolation level are set manually
 
 ## Types of Distributed Concurrency control
-
 ### 1. Optimistic concurrecny control
-
 - isolation level used below REPEATABLE READ
 - much higher concurrency
 - no chance of deadlock
 - in case of conflict, overhead of transaction rollback and retry logic is there
+
 
 | Timeline | Transaction A                                   | Transaction B                                            | DB                                     |
 | -------- | ----------------------------------------------- | -------------------------------------------------------- | -------------------------------------- |
@@ -147,7 +132,6 @@ Based upon DB, there is a default for every DB, if no isolation level are set ma
 | T5       | Commit                                          |                                                          | id: 1, status: booked, version: 2      |
 | T6       |                                                 | select for update (version validation happens and fails) | id: 1, status: booked, version: 2 X(B) |
 | T7       |                                                 | Rollback                                                 | id: 1, status: booked, version: 2      |
-
 ```mermaid
 flowchart TD
 start[create transaction]
@@ -162,7 +146,6 @@ modified -->|No| update
 ```
 
 ### 2. Pessimistic Concurrency Control
-
 - isolation level used Repeatable read and searializable
 - less concurrecny compared to optimistic
 - deadlock is possible, then then transactions stuck in deadlock are forced to rollback
@@ -171,14 +154,10 @@ modified -->|No| update
 2 Phase locking is a popular pessimistic concurrecny control
 
 ---
-
 # Related
-
 [[Transaction Handling in Distributed systems|transaction]]
 
 ---
-
 # References / Sources
-
-![Yt Video](https://www.youtube.com/watch?v=D3XhDu--uoI\&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7\&index=22)
-![yt](https://www.youtube.com/watch?v=lceenm34m-w\&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7\&index=23)
+![Yt Video](https://www.youtube.com/watch?v=D3XhDu--uoI&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=22)
+![yt](https://www.youtube.com/watch?v=lceenm34m-w&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=23)

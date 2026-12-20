@@ -23,13 +23,11 @@ type: literature
 # Introduction
 
 # Trend Identification
-
 - uptrend
 - downtrend
 - sideways or consolidation trend
 
 Rules:
-
 - Trend is the friend
 - never trade against the trend
 - there are various trading strategies like reversal, but they are difficult
@@ -38,9 +36,9 @@ Rules:
 
 `How to know strength of trend change`
 We use `adx filter` if adx > 25 then the trend change is significant
-
 # Support and Resistance Identification
 
 ---
-
 # References
+
+

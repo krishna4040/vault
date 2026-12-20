@@ -18,9 +18,7 @@ type: permanent
 ---
 
 # Number
-
-$n = d_{k}d_{k-1}\dots d_{1}d_{0}$
-
+$$n = d_{k}d_{k-1}\dots d_{1}d_{0}$$
 # Iterating Over Digits
 
 ```tabs
@@ -30,9 +28,7 @@ $$n \% 10$$
 tab: Removing Last Digit
 $$n \leftarrow \left\lfloor  \frac{n}{10}  \right\rfloor $$
 ```
-
 **Standard Digit processing Loop**
-
 ```cpp
 while (n > 0) {
 	int digit = n % 10;
@@ -42,7 +38,7 @@ while (n > 0) {
 
 Some applications of iterating over digits involve:
 
-````tabs
+`````tabs
 tab: Sum of digits
 $$S(n) = \sum_{i}d_{i}$$
 ```cpp
@@ -98,10 +94,8 @@ mx = max(mx, digit);
 - we can find second max/min in O(n) time
 
 
-````
-
+`````
 Some Number Types Based on Digit
-
 ```tabs
 tab: Palindrome Number
 $$\exists n, rev(n) = n \implies \text{n is palindrome}$$
@@ -130,10 +124,8 @@ tab: Polyhedral Numbers
 - Tetrahedral: $n=\frac{k(k+1)(k+2)}{6}$
 - Pentagonal: $n=\frac{k(3k-1)}{2}$
 ```
-
 # Digital Root
-
-$$$DR(n) = \begin{cases}
+$$DR(n) = \begin{cases}
 0 & n = 0 \\
 1 + (n-1)\%9 & n > 0
 \end{cases}$$
@@ -142,4 +134,3 @@ For a normal integer: $n \leq 10^{18}$ the number of digits is at most 19 theref
 
 For $n > 10^{5}$ use string representation.
 # Digit DP
-$$$

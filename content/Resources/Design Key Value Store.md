@@ -80,9 +80,10 @@ Replication is the solution
 
 # GET and PUT
 
-$R + W > N$
+$$R + W > N$$
 
-R means the minimum number of nodes that need to be part of a successful read operation while W is the minimum number of nodes involved in a successful write operation
+  
+R means the minimum number of nodes that need to be part of a successful read operation while W is the minimum number of nodes involved in a successful write operation  
 
 ![[System/Assets/mz1wyem1.bmp]]
 
@@ -115,7 +116,7 @@ Last write win algorithm is used to resolve conflict
 ## Limitations
 
 - The size of vector clocks may increase if multiple servers write to the same object simultaneously
-- we can have a long version like this: (\[𝐴,10],\[𝐵,4],\[𝐶,1],\[𝐷,2],\[𝐸,1],\[𝐹,3],\[𝐺,5],\[𝐻,7],\[𝐼,2],\[𝐽,2],\[𝐾,1],\[𝐿,1])(\[_A_,10],\[_B_,4],\[_C_,1],\[_D_,2],\[_E_,1],\[_F_,3],\[_G_,5],\[_H_,7],\[_I_,2],\[_J_,2],\[_K_,1],\[_L_,1])
+- we can have a long version like this: ([𝐴,10],[𝐵,4],[𝐶,1],[𝐷,2],[𝐸,1],[𝐹,3],[𝐺,5],[𝐻,7],[𝐼,2],[𝐽,2],[𝐾,1],[𝐿,1])([_A_,10],[_B_,4],[_C_,1],[_D_,2],[_E_,1],[_F_,3],[_G_,5],[_H_,7],[_I_,2],[_J_,2],[_K_,1],[_L_,1])
 - We employ a clock truncation strategy to store a timestamp with each (node, counter) pair to show when the data item was last updated by the node
 - Vector clock pairs are purged when the number of (node, counter) pairs exceeds a predetermined threshold (let’s say 10)
 
@@ -144,13 +145,19 @@ Let’s suppose we have the virtual nodes A and B in the ring
 
 The ranges that each virtual node covers are defined in table form
 
+  
+
 ![[System/Assets/90ooxy5i.bmp]]
 
 Merkle tree for Node A
 
+  
+
 ![[System/Assets/727k8mik.bmp]]
 
 Merkle tree for Node B
+
+  
 
 ![[System/Assets/pj78srcq.bmp]]
 
@@ -160,11 +167,12 @@ Let’s suppose a new virtual node, N8, of A is added and the ranges are updated
 
 The updated ranges that each virtual node covers are defined in table form
 
+  
+
 ![[System/Assets/jy51wwai.bmp]]
 
 The updated Merkle tree for Node B
 
 # Related
-
 [[Scale from 0 to 1M users|scale]]
 [[Hashing and Consistent Hashing|hashing]]

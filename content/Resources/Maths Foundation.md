@@ -33,12 +33,10 @@ type: literature
 
 **Subsequent percentage change**
 suppose $X$ rises by $x\%$ and then falls by $y\%$ then final value would be
-
 $$
 \text{final} = X(1+x)(1-y)
 $$
-
-Note even if $x=y, \text{final} \neq X$
+Note even if $x=y, \text{final} \neq X$ 
 
 # Probability
 
@@ -47,31 +45,21 @@ Note even if $x=y, \text{final} \neq X$
 | Random Experiment | process whose outcome is uncertain before it occurs |
 | Sample Space      | Collection of all the outcomes                      |
 | Event             | Collection of one or more outcomes, $E\subset S$    |
-
 ## Probability of an Event E
-
 $$
 P(E) = \frac{n(E)}{n(S)}
 $$
-
 - $0 \leq P(E) \leq 1$
 - $P(E^{c})=1-P(E)$
 - $P(S) = 1$
-
 ## Probability for Two Events
-
 ## General Rule of Addition
-
-$P(A\cup B)=P(A)+P(B)-P(A \cap B)$
-
+$$P(A\cup B)=P(A)+P(B)-P(A \cap B)$$
 - $\text{if } A \cap B = \phi \implies P(A\cup B) = P(A)+P(B)$, A and B are called Mutually exclusive, $P(A \cap B) = 0$
-
 ## Conditional Probability
-
 $$
 P(A\mid B) = \frac{P(A \cap B)}{P(B)}
 $$
-
 > [!abstract] Intution
 > Without additional information its $P(A)$ but known that B has occur relevant universe becomes the outcomes where B occured.
 
@@ -91,7 +79,6 @@ $$
 P(A) = \sum_{i}P(A\mid B_{i})P(B_{i})
 $$
 ```
-
 # Statistics
 
 | Term        | Meaning                    |
@@ -137,7 +124,6 @@ $$
 where $f(x)$ is frequency function defined as $f(x)=\sum_{i=1}^{n}1_{x_{i}=x}$ and $1_{x_{i}=x}$ is indicator function defined as $1_{x_{i}=x}=\begin{cases}1 & x_{i}=x \\  0 & x_{i}\neq x\end{cases}$
 
 ```
-
 Some `Spread` analysis include:
 
 ```tabs:
@@ -189,9 +175,7 @@ $$P(X\leq Q_{p})=p, 0 \leq p \leq 1$$
 IQR is the interquartile range defined as $IQR=Q_{3}-Q{1}$
 Variance/SD use all observations, IQR focuses on central 50%
 ```
-
 Some `Shape` analysis include:
-
 ```tabs
 tab: Skewness
 > captures asymmetry in observations.
@@ -210,11 +194,10 @@ $$
 \beta_{2}=\frac{E[(X-\mu)^{4}]}{\sigma^{4}}
 $$
 ```
-
 ## Random Variable
 
-> It is a Function that assigns a numerical value to each outcome $\omega$ of sample space $\Omega$ defined as
+>It is a Function that assigns a numerical value to each outcome $\omega$ of sample space $\Omega$ defined as
 
-$X:\Omega\to \mathbb{R}$
+$$X:\Omega\to \mathbb{R}$$
 
 # Calculus

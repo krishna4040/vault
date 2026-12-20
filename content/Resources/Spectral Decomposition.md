@@ -21,27 +21,21 @@ type: literature
 ---
 
 # Eigen decomposition
-
-Let A be a square matrix of order n, also let {v1,v2,...,vn} be n LI eigenvectors of A, then A can be factorized as $A = PDP^{-1}$
+Let A be a square matrix of order n, also let {v1,v2,...,vn} be n LI eigenvectors of A, then A can be factorized as $$A = PDP^{-1}$$
 The ith column of P is the eigenvector vi of A, and D is a diagonal matrix whose diagonal elements are the corresponding eigen values of A.
-$D_{ii}=\lambda_{i}$
-
+$$D_{ii}=\lambda_{i}$$
 > [!note]
 > Every square matrix does not pocesses eigen decomposition
 
 **Condition for eigen decomposition**
 We need AM=GM for each eigen value of A
-
 - The matrix A should have n LI eigenvectors
 - The eigenvectors of A forms a basis of n-dimensional vector space
-
 # Spectral decomposition
-
 Let A be a nXn symmetric matrix. Then, the eigen Decomposition of A is guaranteed.
-$A = PDP^{-1}$
+$$A = PDP^{-1}$$
 consider lam1,lam2,...,lamn are the eigen values of A and correspondingly v1,v2,...,vn eigen vectors of A then
-
-$$$A = \begin{bmatrix}
+$$A = \begin{bmatrix}
 v_{1} & v_{2} & \dots & v_{n}
 \end{bmatrix}\begin{bmatrix}
 \lambda_{1} \\
@@ -68,26 +62,23 @@ The decomposition of a matrix A in n rank-1 matrices is known as spectral decomp
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                | created        |
-| ----------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Singular Value Decomposition.md\|Singular Value Decomposition]]         | April 02, 2025 |
-| [[Resources/Low Rank Approximations.md\|Low Rank Approximations]]                   | April 02, 2025 |
-| [[Resources/Principal Component Analysis - I.md\|Principal Component Analysis - I]] | April 02, 2025 |
-| [[Resources/PCA  Derivation and Examples.md\|PCA  Derivation and Examples]]         | April 02, 2025 |
-| [[Resources/Linear Discriminant Analysis.md\|Linear Discriminant Analysis]]         | April 02, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                        | created        |
-| ----------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Special matrices and Properties.md\|Special matrices and Properties]]                           | April 02, 2025 |
-| [[Resources/Eigenvalues and Eigenvectors.md\|Eigenvalues and Eigenvectors]]                                 | April 02, 2025 |
-| [[Resources/Orthogonal Complement and Projection Mapping.md\|Orthogonal Complement and Projection Mapping]] | March 31, 2025 |
-| [[Resources/Norms and Spaces.md\|Norms and Spaces]]                                                         | March 31, 2025 |
-| [[Resources/Linear Transformations.md\|Linear Transformations]]                                             | March 30, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 ---
 # References
 
 ![](https://www.youtube.com/watch?v=x9pNERc7Tac)
-$$$

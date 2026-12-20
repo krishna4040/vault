@@ -14,21 +14,18 @@ mode: Full Mode
 ---
 
 # Overview
-
-- \[Name::Experiments]
-- \[Description::These are Side Hustle or Business Ideas]
+- [Name::Experiments]
+- [Description::These are Side Hustle or Business Ideas]
 
 # Goals / Outcomes
 
 **Purpose (Primary Goal)**
-
 > At 45 I don’t want to be Job dependent, I want to build multiple passive income sources, so I can enjoy my retirement, after automating these passive income sources.
 
 **Sub Goal**
-
 - [ ] Ecommerce
-  - [ ] Drop-shipping
-  - [ ] Inventory Based Business
+	- [ ] Drop-shipping
+	- [ ] Inventory Based Business
 - [ ] Affiliate Marketing
 - [ ] SAAS
 - [ ] AI Agents
@@ -48,8 +45,6 @@ mode: Full Mode
 | Monthly Passive Income (₹)          | Outcome    | 0       | ₹10K–₹30K      | Monthly   |
 | Failed Experiments Logged           | Learning   | 0       | 10             | Monthly   |
 | Systems Automated (tools/workflows) | System     | 0       | 3              | Quarterly |
-
 # Projects
-
 | File | status | priority |
 | ---- | ------ | -------- |

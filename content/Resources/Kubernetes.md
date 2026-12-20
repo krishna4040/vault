@@ -16,11 +16,9 @@ type: literature
 ---
 
 # Comparison Table
-
 ![[System/Assets/WhatsApp Image 2025-01-12 at 16.11.05_5ed0bd5c.jpg]]
 
 ![[System/Assets/WhatsApp Image 2025-01-12 at 18.15.07_ad13198f.jpg]]
-
 ```mermaid
 flowchart TD
     %% User Interaction Layer

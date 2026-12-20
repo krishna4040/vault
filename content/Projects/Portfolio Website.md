@@ -14,18 +14,15 @@ priority: 2
 ---
 
 # Overview
-
-- \[Name::Portfolio Website]
-- \[Description::Design and launch a personal portfolio website to showcase skills, projects, and writing as part of personal branding]
+- [Name::Portfolio Website]
+- [Description::Design and launch a personal portfolio website to showcase skills, projects, and writing as part of personal branding]
 
 # Goals / Outcomes
 
 **Purpose (Primary Goal)**
-
 > Establish a strong online presence with a dedicated portfolio site that acts as a central hub for personal brand — showcasing projects, blog, resume, and contact.
 
 **Sub Goal**
-
 - [ ] Design & layout (wireframe, color scheme, typography)
 - [ ] Build core pages (Home, About, Projects, Blog, Contact)
 - [ ] Write bio and project descriptions
@@ -46,12 +43,11 @@ priority: 2
 | Inbound Leads via Site  | Outcome | 0       | 2–5/month       | Monthly |
 
 **Definition of Done**
-
 > Site is live on custom domain, all core pages complete, indexed by Google, and linked from all social profiles.
 
 # Infrastructure
 
-_Infrastructure Cost_
+*Infrastructure Cost*
 
 | Service    | Usage   | Estimated Cost (Monthly) | Notes                        |
 | ---------- | ------- | ------------------------ | ---------------------------- |
@@ -59,7 +55,7 @@ _Infrastructure Cost_
 | Domain     | Yearly  | ₹800–₹1200/yr            | .dev or .me domain           |
 | CMS        | Blogs   | ₹0                       | Markdown / Notion / Obsidian |
 
-_Environments_
+*Environments*
 
 | ENV     | URL |
 | ------- | --- |
@@ -69,10 +65,17 @@ _Environments_
 
 # References
 
-````tabs
+~~~~tabs
 ```
 tab: Documents
-
+```dataview
+list
+from #document
+where project="Portfolio Website"
+```
 tab: Resources
-~
-````
+```dataview
+list
+from #resource
+where project="Portfolio Website"
+~~~~

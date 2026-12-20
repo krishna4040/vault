@@ -16,12 +16,10 @@ cover:
 type: literature
 ---
 
-IF **API Gateway** a single entry point, how does it handle millions of request per second?
+IF __API Gateway__ a single entry point, how does it handle millions of request per second?
 also
-How **API Gateway** is different from load balancer? Does it comes before or after load balancer?
-
+How __API Gateway__ is different from load balancer? Does it comes before or after load balancer?
 # What is API Gateway
-
 In simple terms, it accepts the client API request and routes them to correct backend service based on API endpoint.
 
 ```mermaid
@@ -33,7 +31,7 @@ s3[sales service]
 client ---> gateway ---> s1 & s2 & s3
 ```
 
-**Isn't this what load balancer also does?**
+__Isn't this what load balancer also does?__
 No, Generally load balancer simply distribute the traffic to the multiple instances of  a microservice based on various factors like health, traffic load, etc.
 But usually they dont have capability to understand an API and then take decision to route it.
 
@@ -46,10 +44,9 @@ s3[payment microservice 3]
 n --->|api| LB ---> s1 & s2 & s3
 ```
 
+
 Apart from routing api gatewaus does more
-
 ## 1. API Composition
-
 problem: lets say, we are visiting **My orders** page.
 
 ```mermaid
@@ -98,28 +95,21 @@ api --->|4- if token is valid| s1 & s2 & s3
 ```
 
 ## Rate limiting
-
 We can set rules like:
-
 #### Manage Burst limit:
-
 Use to limit the Burst traffic, means max no. of concurrent request that AOU Gateway can handle before it returns 429(Too many requests)
 
 #### API Throttling
-
 Limiting the number of requests from an individual or an application by temp blocking the request, once they ceossed the allowed request rate.
 
 #### IP Based blocking
 
 #### API Queues
-
 Hold requests to an API, which can not be processed immediately. It helps to handle the Thundering herd effect
 
 ## Service Discovery
-
 As mivrosevices can scale up and down, its necessary to know the location(IP  address and Port). Service Discovery keep tracks of those.
-
-- **Approach1** -> Each Microservice register or de register themselves.
+- __Approach1__ -> Each Microservice register or de register themselves.
 - **Approach2** -> Service Discovery, keeps health check of all the registered microservices and keep only active microservices location.
 
 ```mermaid
@@ -131,13 +121,12 @@ api ---> s1 & s2 & s3
 ```
 
 And many other capabilities like:
-
 - Request Response transformation
 - Response caching
 - Logging
 
 Now lets come back to question
-**If api gateway is a single  entry point, how does it handle millions of requests per second?**
+__If api gateway is a single  entry point, how does it handle millions of requests per second?__
 
 ```mermaid
 flowchart LR
@@ -194,14 +183,11 @@ end
 client --> DNS --> Reigon1 & Reigon2
 ```
 
+
 ---
-
 # Related
-
 [[Web servers and API gateways]]
 
 ---
-
 # References / Sources
-
-![Yt Video](https://www.youtube.com/watch?v=dkgxvnk8cWw\&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7\&index=28\&t=253s)
+![Yt Video](https://www.youtube.com/watch?v=dkgxvnk8cWw&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=28&t=253s)

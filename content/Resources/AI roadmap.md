@@ -28,7 +28,6 @@ This roadmap transforms you into an AI/ML expert, covering data handling, advanc
 For complete novices.
 
 ### Learning Objectives
-
 - Python basics (variables, loops, functions)
 - Intro to math (linear algebra, probability, basic statistics)
 - Version control basics (Git/GitHub)
@@ -52,13 +51,11 @@ For complete novices.
 ## 📊 **Stage 1: Core Foundations (2-4 Months)**
 
 ### 1. Math & Statistics
-
 - Linear Algebra, Calculus, Probability
 - Introductory Statistics (mean, median, variance)
 - Bayesian Probability Basics
 
 ### 2. Programming
-
 - Python (NumPy, Pandas, Matplotlib)
 - Data Structures (lists, dictionaries, trees)
 - SQL (MySQL, BigQuery, advanced joins, window functions)
@@ -87,12 +84,10 @@ For complete novices.
 ## 📈 **Stage 2: Data Analysis & Visualization (2-4 Months)**
 
 ### 1. Data Collection & Cleaning
-
 - Scraping (BeautifulSoup), APIs (REST APIs, GraphQL)
 - Data Cleaning & Validation (Great Expectations)
 
 ### 2. Visualization & Storytelling
-
 - Excel (VBA), Power BI/Tableau
 - Data Storytelling techniques
 - Geospatial Data Visualization (GeoPandas, Folium)
@@ -120,12 +115,10 @@ For complete novices.
 ## 💠 **Stage 3: Core Machine Learning (3-5 Months)**
 
 ### 1. Supervised Learning
-
 - Regression, Classification (XGBoost)
 - Evaluation Metrics (F1 Score, ROC-AUC)
 
 ### 2. Unsupervised Learning
-
 - Clustering, PCA
 - Anomaly Detection, Dimensionality Reduction (t-SNE, UMAP)
 - Time Series Analysis (ARIMA, Prophet)
@@ -151,7 +144,6 @@ For complete novices.
 🌉 **Bridge:** Scikit-learn + PyTorch hybrid classifier
 
 🖥️ **Hardware Intro:**
-
 - Basics of cloud platforms (AWS S3, GCP Storage)
 - Intro to GPU usage (Google Colab free tier)
 
@@ -160,12 +152,10 @@ For complete novices.
 ## 🤖 **Stage 4: Deep Learning & Specializations (4-6 Months)**
 
 ### 1. Neural Networks
-
 - FNN, CNN, RNN
 - Transfer Learning, Domain Adaptation
 
 ### 2. Specializations
-
 - CV: YOLO, Medical Image Analysis
 - NLP: Tokenization, Embeddings (Word2Vec, GloVe, BERT)
 - Graph Neural Networks (GNNs)
@@ -193,7 +183,6 @@ For complete novices.
 ## 🔥 **Stage 5: Generative AI & Advanced Models (3-5 Months)**
 
 ### 1. Foundation Models
-
 - Transformers (GPT, T5), Fine-Tuning (LoRA, PEFT, Adapters)
 - Diffusion Models (Intro + implementation)
 - Multimodal Models (CLIP, DALL-E)
@@ -222,13 +211,11 @@ For complete novices.
 ## 🎮 **Stage 6: Reinforcement Learning (3-5 Months)**
 
 ### 1. Core RL Concepts
-
 - Policies, Rewards, Q-Learning
 - Multi-Agent RL
 - Game Theory Basics for RL
 
 ### 2. Advanced RL
-
 - Deep Q-Networks (DQN)
 - Policy Gradients
 - Real-World Applications (Robotics, Recommendation Systems)
@@ -248,18 +235,15 @@ For complete novices.
 ## 🛠️ **Stage 7: MLOps & Model Deployment (3-5 Months)**
 
 ### 1. Deployment & Monitoring
-
 - FastAPI, TensorFlow Serving
 - Model Compression (Quantization, Pruning)
 - Edge AI (TensorFlow Lite, ONNX)
 
 ### 2. Responsible AI
-
 - Bias Detection & Mitigation (IBM AI Fairness 360, Google’s What-If Tool)
 - Privacy-Preserving ML
 
 ### 3. AI System Design
-
 - Designing Large-Scale AI Systems (Model Ensembles, Distributed Training)
 - Cost Optimization and Performance Trade-offs
 
@@ -276,18 +260,15 @@ For complete novices.
 ## 🌟 **Stage 8: Staying Current (Ongoing)**
 
 ### 1. Paper Reading
-
 - Strategies: Skim abstract, focus on methods/results
 - Tools: ArXiv, Google Scholar, PapersWithCode
 
 ### 2. Conferences & Networking
-
 - Attend conferences (NeurIPS, ICML)
 - Join AI/ML communities (Discord, LinkedIn)
 - Contribute to open-source projects
 
 ### 3. Capstone Project
-
 - End-to-End AI System (e.g., from data collection to deployment)
 - Suggested Topics: Climate Modeling, Autonomous Systems
 
@@ -298,13 +279,11 @@ For complete novices.
 ## 🧮 **Stage 9: Advanced Mathematics for AI/ML (Optional, 2-3 Months)**
 
 ### 1. Advanced Math Topics
-
 - Fourier Transforms
 - Variational Calculus
 - Advanced Optimization Techniques
 
 ### 2. Applications in AI/ML
-
 - Signal Processing for Time Series
 - Variational Inference in Bayesian Models
 
@@ -315,13 +294,11 @@ For complete novices.
 ## 🔒 **Stage 10: Security in ML (2-3 Months)**
 
 ### 1. Adversarial Attacks
-
 - Evasion Attacks
 - Poisoning Attacks
 - Defensive Techniques (Adversarial Training)
 
 ### 2. Tools & Frameworks
-
 - Adversarial Robustness Toolbox (ART)
 - Foolbox
 
@@ -332,13 +309,11 @@ For complete novices.
 ## 💼 **Stage 11: Business & Product Focus (2-3 Months)**
 
 ### 1. ML in Production Strategy
-
 - Cost Optimization
 - Performance Trade-offs
 - ML Product Lifecycle
 
 ### 2. Business Impact
-
 - Aligning ML with Company Goals
 - Measuring ROI of ML Projects
 

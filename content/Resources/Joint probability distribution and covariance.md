@@ -22,20 +22,14 @@ type: literature
 ---
 
 # Random Vector
-
 Let $X_{1},X_{2},\dots,X_{n}$ be n random variables. Then, $X=\begin{bmatrix}X_{1}&X_{2}&\dots&X_{3}\end{bmatrix}^{T}$ is calle a random vector
-
 # Joint Prob Distributions
-
 Consider a random vector X as $X=\begin{bmatrix}X_{1}&X_{2}&\dots&X_{3}\end{bmatrix}^{T}$. the distribution of X is called JD of random variables $X_{1},X_{2},\dots,X_{n}$ defined as:
-$f_{X}(x_{1},x_{2},\dots ,x_{n})=P[X_{1}=x_{1}, X_{2}=x_{2},\dots,X_{n}=x_{n}]$
+$$f_{X}(x_{1},x_{2},\dots ,x_{n})=P[X_{1}=x_{1}, X_{2}=x_{2},\dots,X_{n}=x_{n}]$$
 for discrete random variables, $f_{X}$ gives the **joint pmf** while for continuous random variables, $f_{X}$ gives the **joint pdf**
-
 # Marginal distributions
-
 Consider a random bi variate vector $W=(X,Y)$ and let $f(x,y)$ be tjje joint prob distribution of W. The distribution of X is called marginal distribution of the random variable X defiend as
-
-$$$f_{X}(x)=\begin{cases}
+$$f_{X}(x)=\begin{cases}
 \sum_{Y}f(x,y), \text{ W is discrete} \\
 \int_{y}f(x,y)dy, \text{ W is continuous}
 \end{cases}$$
@@ -90,21 +84,23 @@ properties of covariance matrix
 # Follow up
 `````tabs
 tab: Next Lectures
-| File | created |
-| ---- | ------- |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                        | created        |
-| ------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Continuous probability distributions.md\|Continuous probability distributions]] | April 18, 2025 |
-| [[Resources/Discrete probability distributions.md\|Discrete probability distributions]]     | April 18, 2025 |
-| [[Resources/Expectation and Variance.md\|Expectation and Variance]]                         | April 18, 2025 |
-| [[Resources/Bayes' theorem and Random variables.md\|Bayes' theorem and Random variables]]   | April 18, 2025 |
-| [[Resources/Review on Probability.md\|Review on Probability]]                               | April 18, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=slyRsDIX7tA)
-$$$

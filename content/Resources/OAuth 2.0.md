@@ -17,10 +17,8 @@ type: literature
 ---
 
 # OAUTH
-
-OAUTH stands for _Open authorization_
+OAUTH stands for *Open authorization*
 Why it is used?
-
 - It's a Authorization framework
 - Enables secure third party access to user protected data
 
@@ -32,18 +30,15 @@ user -->|gives permission to access his protected data| third --> gmail --> thir
 ```
 
 4 important roles or actors involved in it:
-
 - Resource owner
 - client
 - Authorization server
 - Resource hosting server
 
 Authorization Grant Types(mechanism used by client to get access token):
-
 - Authorization code grant
 
 ## Authorization code grant
-
 ```mermaid
 sequenceDiagram
 participant R as Resource owner
@@ -62,11 +57,8 @@ RS -->> AS: 9. validate the Access token
 As -->> RS: 10. valid/ invalid
 RS -->> C: 11.if valid provide protected data else 4XX error
 ```
-
 ### Sample API
-
 #### Registration process:
-
 ```http
 POST /register
 Request 
@@ -81,9 +73,7 @@ Response
 	client_secret: {confidential info client and AS know},
 }
 ```
-
 #### Fetch Authorization code
-
 ```http
 GET /authorize?
 	response_type=code
@@ -92,11 +82,8 @@ GET /authorize?
 ```
 
 ---
-
 # Related
 
 ---
-
 # References / Sources
-
-[Yt Video](https://www.youtube.com/watch?v=3Gx3e3eLKrg\&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7\&index=24)
+[Yt Video](https://www.youtube.com/watch?v=3Gx3e3eLKrg&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=24)

@@ -36,27 +36,22 @@ tab: Compound Rate
 Let R be sequnce of n Rate changes then cumulative rate can be defined as
 $$R_{final} = \prod_{r_{i}\in R}^{n} (1+r_{i})-1$$
 ```
-
 # Growth
-
 $$
 G = 1+r
 $$
 
 Growth can be either simple or compound.
-
 ## Simple
 
 > Growth Calculated from original principal each period say n
 
-$FV = PV(1+rn)$
-
+$$FV = PV(1+rn)$$
 ## Compounded
 
 > Growth Calculated from previous periods Base, if total periods is n then
 
-$FV = PV(1+r)^{n}$
-
+$$FV = PV(1+r)^{n}$$
 ### Rate across periods
 
 > suppose you know a compound rate $r_{1}$ for a period of length $t_{1}$ and you want the equivalent compound rate $r_{2}$ for another period $t_{2}$
@@ -64,10 +59,8 @@ $FV = PV(1+r)^{n}$
 $$
 r_{2} = (1+r_{1})^{t_{2}/t_{1}}-1
 $$
-
 > [!note] CAGR (Compound Annual growth rate)
 > when $t_{2}=1yr$ then $r_{2}=CAGR$ implies
->
 > $$
 > CAGR = (1+r_{1})^{1/t_{1}}-1 = (\frac{FV}{PV})^{1/n}-1
 > $$

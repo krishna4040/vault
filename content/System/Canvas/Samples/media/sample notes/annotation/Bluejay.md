@@ -15,7 +15,7 @@ Bluejays, are among the most recognizable birds due to their vivid blue, white, 
 
 Bluejays, including their long, rounded tails, **measure approximately 9 to 12 inches**. Their bright blue upper parts result from light interference rather than pigmentation - a phenomenon known as structural coloration.
 
-Bluejays play a crucial role in forest regeneration by storing acorns and other nuts for later consumption. ^\[They assist in propagating new trees] Their mating habits are monogamous, often pairing for life.
+Bluejays play a crucial role in forest regeneration by storing acorns and other nuts for later consumption. ^[They assist in propagating new trees] Their mating habits are monogamous, often pairing for life.
 
 [^1]: Cyanocitta cristata
 [^2]: Wikipedia - Bluejay [Link](https://en.wikipedia.org/wiki/Blue_jay)

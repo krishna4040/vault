@@ -66,6 +66,8 @@ n3 ~~~ microservices
 - Improper decomposition leads to face challenges of both the architecture that includes increase in latency
 - Management overhead change in one service will impact other
 
+  
+
 ---
 
 ## Micro service Decomposition
@@ -92,21 +94,19 @@ n3 ~~~ microservices
 ### Tools
 
 1. Modelleing tools
-   1. Event storming tools: Miro
-   2. UML tools: draw.io
+    1. Event storming tools: Miro
+    2. UML tools: draw.io
 2. API management tools:
-   1. API gateways: APIgee, Amazon API gateway
-   2. API documentation: AsyncAPI doc, OpenAPI doc
+    1. API gateways: APIgee, Amazon API gateway
+    2. API documentation: AsyncAPI doc, OpenAPI doc
 3. Contanerisation and orchrestration: Docker and kubernetes
 4. Service mesh: Istio
 5. CI/CD: Github actions, Jenkins
 6. Monitoring and logging
-   1. Prometheus
-   2. ELK(Elastic search, Logstash, kibana)
-   3. Grafana
+    1. Prometheus
+    2. ELK(Elastic search, Logstash, kibana)
+    3. Grafana
 
 ---
-
 # Related
-
 [[Design patterns]]

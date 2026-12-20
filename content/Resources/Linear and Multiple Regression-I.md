@@ -21,25 +21,21 @@ type: literature
 ---
 
 # Regression
-
-It refers to the problem of learning the relationships between some input variables $X = [x_{1},x_{2},\dots ,x_{n}]^{T}$
-and a quantitative output variable y. Means, regression is about learning a model f such that $y = f(x)+\epsilon$
-
+It refers to the problem of learning the relationships between some input variables $$X = [x_{1},x_{2},\dots ,x_{n}]^{T}$$
+and a quantitative output variable y. Means, regression is about learning a model f such that $$y = f(x)+\epsilon$$
 # Linear/ Multiple Linear Regression
-
 The Linear regression model describes the output variable y (a scaler) as an affine combination of the input variables x1;x2;...;xp plus a noise term epsilon, i.e. where, ai are the parameters or wights of the regression model which we need to estimate based on the given data
-$y = f(x_{1},x_{2},\dots x_{n})+\epsilon$
+$$y = f(x_{1},x_{2},\dots x_{n})+\epsilon$$
 
 | Emp | Age           | Exp           | Edu           | Sal       |
 | --- | ------------- | ------------- | ------------- | --------- |
-| E1  | $x_{1}^{1}$ | $x_{2}^{1}$ | $x_{3}^{1}$ | $y_{1}$ |
-| E2  | $x_{1}^{2}$ | $x_{2}^{2}$ | $x_{3}^{2}$ | $y_{2}$ |
-| En  | $x_{1}^{n}$ | $x_{2}^{n}$ | $x_{3}^{n}$ | $y_{n}$ |
+| E1  | $$x_{1}^{1}$$ | $$x_{2}^{1}$$ | $$x_{3}^{1}$$ | $$y_{1}$$ |
+| E2  | $$x_{1}^{2}$$ | $$x_{2}^{2}$$ | $$x_{3}^{2}$$ | $$y_{2}$$ |
+| En  | $$x_{1}^{n}$$ | $$x_{2}^{n}$$ | $$x_{3}^{n}$$ | $$y_{n}$$ |
 **System of Linear Equations**
-$y_{i}=\alpha_{0}+\alpha_{1}x_{1}^{i}+\alpha_{2}x_{2}^{i}+\alpha_{3}x_{3}^{i}, \space 1\leq i\leq n$
+$$y_{i}=\alpha_{0}+\alpha_{1}x_{1}^{i}+\alpha_{2}x_{2}^{i}+\alpha_{3}x_{3}^{i}, \space 1\leq i\leq n$$
 **Matrix Determination of SOLE**
-
-$$$A = \begin{bmatrix}
+$$A = \begin{bmatrix}
 1 & x_{1}^{1} & x_{2}^{1} & x_{3}^{1} \\
 1 & x_{1}^{2} & x_{2}^{2} & x_{3}^{2} \\
 . & . & . & . \\
@@ -115,4 +111,3 @@ From
 ---
 # References
 ![](https://www.youtube.com/watch?v=ldVOzC2v7wI)
-$$$

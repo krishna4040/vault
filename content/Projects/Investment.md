@@ -15,12 +15,10 @@ mode: Full Mode
 ---
 
 # Overview
-
-- \[Name::Investment]
-- \[Description::{{Description}}]
+- [Name::Investment]
+- [Description::{{Description}}]
 
 # Roadmap (Syllabus)
-
 Refer Here → [[Financial Roadmap]]
 Mentor → [[Investing Prompt]]
 
@@ -35,24 +33,24 @@ Mentor → [[Investing Prompt]]
 | API response    | Outcome | 100ms   | 10ms          | monthly |
 
 **Definition of Done**
-
 > When this project is considered complete?
 
 # References
 
-````tabs
+~~~~tabs
 ```
 tab: Foundation
-| File                                                    | author | created          |
-| ------------------------------------------------------- | ------ | ---------------- |
-| [[Resources/Maths Foundation.md\|Maths Foundation]]     | \-     | October 06, 2026 |
-| [[Resources/Finance Foundation.md\|Finance Foundation]] | \-     | October 08, 2026 |
-
+```dataview
+table author, created
+from #resource and #foundation 
+where project="Investment"
+sort created ASC
+```
 tab: Stocks
-| File                                                        | author                       | created          |
-| ----------------------------------------------------------- | ---------------------------- | ---------------- |
-| [[Resources/Investments Basics.md\|Investments Basics]]     | <ul><li>Piyush Raj</li></ul> | January 04, 2026 |
-| [[Resources/Technical Analysis.md\|Technical Analysis]]     | <ul><li>Piyush Raj</li></ul> | January 22, 2026 |
-| [[Resources/Fundamental Analysis.md\|Fundamental Analysis]] | <ul><li>Piyush Raj</li></ul> | January 22, 2026 |
-
-````
+```dataview
+table author, created
+from #resource and #stocks 
+where project="Investment"
+sort created ASC
+```
+~~~~

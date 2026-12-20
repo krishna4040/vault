@@ -17,7 +17,6 @@ chapter_length: 20
 # Summary
 
 # Topics
-
 - [[Resources/Neediness and Non Neediness.md|Neediness and Non Neediness]]
 - [[Resources/Sexual Investment.md|Sexual Investment]]
 - [[Resources/Seduction.md|Seduction]]

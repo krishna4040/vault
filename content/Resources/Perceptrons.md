@@ -19,14 +19,12 @@ type: literature
 ---
 
 # Perceptron
-
 ![[System/Assets/Pasted image 20250419021913.png]]
-
 - more general computational model than MPN
 - introduction to wigths and mechanism for learning these weigths
 - inputs not longer related to boolean weights
 
-$$$y=\begin{cases}
+$$y=\begin{cases}
 1 \text{ if } \sum_{i=1}^{n}w_{i}*x_{i} \geq\theta \\
 0 \text{ if } \sum_{i=1}^{n}w_{i}*x_{i} < \theta
 \end{cases}$$
@@ -41,23 +39,23 @@ $$y=\begin{cases}
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                                          | created        |
-| ----------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Perceptron Learning Algorithm.md\|Perceptron Learning Algorithm]]                                                 | April 19, 2025 |
-| [[Resources/Proof of Convergence of Perceptron Learning Algorithm.md\|Proof of Convergence of Perceptron Learning Algorithm]] | April 19, 2025 |
-| [[Resources/Linearly Separable Boolean Functions.md\|Linearly Separable Boolean Functions]]                                   | April 19, 2025 |
-| [[Resources/Representation Power of a Network of Perceptrons.md\|Representation Power of a Network of Perceptrons]]           | April 19, 2025 |
-| [[Resources/Sigmoid Neuron.md\|Sigmoid Neuron]]                                                                               | April 21, 2025 |
-
+```dataview
+TABLE created
+FROM #DL 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                    | created        |
-| ------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/McCulloch Pitts Neuron, Thresholding Logic.md\|McCulloch Pitts Neuron, Thresholding Logic]] | April 19, 2025 |
-| [[Resources/History Of DL.md\|History Of DL]]                                                           | April 15, 2025 |
-
+```dataview
+TABLE created
+FROM #DL 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=XKnBn1XZpQI)
-$$$

@@ -19,16 +19,14 @@ type: literature
 ---
 
 # Note
+**Summary of the Problem**  
+User's React input field loses focus after typing due to unnecessary re-renders. The form component is redefined inside the render method, causing React to treat it as a new component each time state changes.  
 
-**Summary of the Problem**\
-User's React input field loses focus after typing due to unnecessary re-renders. The form component is redefined inside the render method, causing React to treat it as a new component each time state changes.
+**Root Cause**  
+Defining `FormPostSingle` as a function component inside `render()` creates a new component instance on every re-render. React unmounts/re-mounts the input, losing focus.  
 
-**Root Cause**\
-Defining `FormPostSingle` as a function component inside `render()` creates a new component instance on every re-render. React unmounts/re-mounts the input, losing focus.
-
-**Best Solution**\
+**Best Solution**  
 Move form JSX directly into render (don't nest components):
-
 ```jsx
 return (
   <main>
@@ -42,22 +40,16 @@ return (
 )
 ```
 
-**Alternative Solutions**
-
+**Alternative Solutions**  
 1. Add stable `key` prop to input/forms
 2. Use `useCallback` for dynamic components
 3. Avoid inline component definitions in render
 
-**Bonus Tips**
-
+**Bonus Tips**  
 - React re-renders when component identities change
 - Unique keys help React track elements
 - Styled-components/child components should be defined outside parent renders
-
 ---
-
 # Connected Ideas
-
 ---
-
 # Related / Sources

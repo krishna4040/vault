@@ -16,24 +16,21 @@ alias: pb
 ---
 
 # Overview
-
-- \[Name::Personal branding]
-- \[Description::start personal branding]
+- [Name::Personal branding]
+- [Description::start personal branding]
 
 # Goals / Outcomes
 
 **Purpose (Primary Goal)**
-
 > Why This Exists?
 
 **Sub Goal**
-
 - [ ] Content Creation
-  - [ ] Blogging
-  - [ ] Instagram
-  - [ ] YouTube
-  - [ ] Twitter
-  - [ ] LinkedIn
+	- [ ] Blogging
+	- [ ] Instagram
+	- [ ] YouTube
+	- [ ] Twitter
+	- [ ] LinkedIn
 - [ ] Portfolio
 - [ ] Automation
 
@@ -49,8 +46,6 @@ alias: pb
 | Profile Views / Reach             | Outcome |         | Increasing trend | Weekly  |
 | Engagement Rate                   | Outcome |         | >5%              | Weekly  |
 | Leads / Inbound Queries           | Outcome |         | 2–5/month        | Monthly |
-
 # Projects
-
 | File | Status | Priority |
 | ---- | ------ | -------- |

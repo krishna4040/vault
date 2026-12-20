@@ -17,38 +17,29 @@ type: literature
 ---
 
 # Interview Questions Based on Messaging Queues
-
 1. What is messaging queue? why its needed and its advantages?
-2. what is the difference **Pub/Sub** and **point to point** messaging queues?
-3. How messaging queues work? **Kafka** and **Rabbit MQ**
+2. what is the difference __Pub/Sub__ and __point to point__ messaging queues?
+3. How messaging queues work? __Kafka__ and __Rabbit MQ__
 4. What happens when queue size limit is reached?
 5. What happens to messages when queue goes down
 6. What happens when consumer goes down?
 7. What happens when consumer not able to process message?
-8. How **Retry** works? Different ways to retry?
+8. How __Retry__ works? Different ways to retry?
 9. How Distributed Messaging Queues works?
-10. What is **Dead Letter Queue** ?
+10. What is __Dead Letter Queue__ ?
 
 # Messaging Queues And Why it is needed?
-
 ```mermaid
 flowchart LR
 Producer -->|MSG| Queue --> Consumer
 ```
-
 ![ms](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6eab95c-f56f-45c7-9248-7e6070c1979b_1614x702.png)
-
 ## USAGE
-
 - **Asynchronous nature** -> latency gets reduced
-- Producer can send message directly to consumer? **No Retry Capability** Messaging queues bring Retry capability, when consumers unable to consume message, it put it back in the queue
-
+- Producer can send message directly to consumer? __No Retry Capability__ Messaging queues bring Retry capability, when consumers unable to consume message, it put it back in the queue
 # Point To Point VS PubSub
-
 ### P2P
-
 Message can be consumed by only 1 consumer
-
 ```mermaid
 flowchart LR
 Publisher -->|msgA| Queue
@@ -56,10 +47,9 @@ Queue -->|msgA ✔️| Consumer1
 Queue -->|msgA ❌| Xonsumer2
 ```
 
+
 ## PubSub
-
 Message can be consumed by multiple consumers
-
 ```mermaid
 flowchart LR
 Publisher --->|msgA| Exchange --> Queue1 & Queue2
@@ -68,15 +58,11 @@ Queue2 -->|msgA ✔️| Consumer2
 ```
 
 # Message Queues Working
-
 ---
-
 ## KAFKA
-
 > Kafka is Pull based approach
 
-**Components**
-
+__Components__
 1. Producer
 2. Consumer
 3. Consumer Groups
@@ -87,8 +73,7 @@ Queue2 -->|msgA ✔️| Consumer2
 8. Cluster
 9. Zookeeper
 
-**Architecture**
-
+__Architecture__
 ```mermaid
 flowchart LR
 	producer
@@ -134,6 +119,7 @@ flowchart LR
 	c3 --> partition11
 ```
 
+
 ```mermaid
 flowchart LR
 subgraph cluster
@@ -146,8 +132,7 @@ producer --> cluster
 broker1 & broker2 & broker3 & broker4 --> zookeeper
 ```
 
-**Working**
-
+__Working__
 ```bash
 msg = {
 	key?: "id",
@@ -191,10 +176,10 @@ zookeeper(
 )
 ```
 
+
 if Consumer 1 goes down then zookeeper will pick another consumer from the same consumer group and it will start consuming data from the committed offset where the previous consumer left reading
 
-**Distributed system case**
-
+__Distributed system case__
 ```mermaid
 flowchart LR
 P0L(P0 Leader)
@@ -220,11 +205,8 @@ P1R(P1 Replica)
 ```
 
 ---
-
 ## RabbitMQ
-
-> RabbitMQ is Pull based approach
-
+>RabbitMQ is Pull based approach
 ```mermaid
 flowchart LR
 exchange1{exchange1}
@@ -233,8 +215,7 @@ producer --> exchange1 & exchange2
 exchange1 --> Queue1 & Queue2
 exchange2 --> Queue2 & Queue3
 ```
-
-**Fanout** -> It will push the message to all the queues related to a message
-**Direct Exchange** -> Routing key is defined for msg schema and queue
-**Topic Exchange** -> wildcard matching to push a msg to specific queue
-**Consumer Fails** -> it put backs in the queue back for retry when retry exceeds it puts in the dead letter queue
+__Fanout__ -> It will push the message to all the queues related to a message
+__Direct Exchange__ -> Routing key is defined for msg schema and queue
+__Topic Exchange__ -> wildcard matching to push a msg to specific queue
+__Consumer Fails__ -> it put backs in the queue back for retry when retry exceeds it puts in the dead letter queue

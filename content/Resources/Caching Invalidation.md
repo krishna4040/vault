@@ -15,6 +15,7 @@ cover:
 type: literature
 ---
 
+
 | **Factor**                    | **Deleting and Re-Caching**                                         | **Updating the Cache**                                             |
 | ----------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------ |
 | **Implementation Simplicity** | **Simple**: Only delete and re-fetch. No special logic.             | **Complex**: Must ensure cache consistency, handle concurrency.    |

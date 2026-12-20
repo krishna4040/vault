@@ -20,51 +20,40 @@ type: literature
 ---
 
 # 🔤 What is One-Hot Encoding?
-
 In **one-hot encoding**, each word in a vocabulary is represented as a vector that is:
-
 - All **zeros** except for a single **one** at the index corresponding to that word.
 - The length of the vector is equal to the size of the vocabulary.
-
 ### 💡 Example
-
 Suppose you have a vocabulary of 4 words:
-
 ```
 ["cat", "dog", "fish", "bird"]
 ```
-
 Then the one-hot encodings would be:
 
 | Word | One-Hot Vector |
 | ---- | -------------- |
-| cat  | \[1, 0, 0, 0]   |
-| dog  | \[0, 1, 0, 0]   |
-| fish | \[0, 0, 1, 0]   |
-| bird | \[0, 0, 0, 1]   |
+| cat  | [1, 0, 0, 0]   |
+| dog  | [0, 1, 0, 0]   |
+| fish | [0, 0, 1, 0]   |
+| bird | [0, 0, 0, 1]   |
 
 ### ✅ Pros
-
 - Simple to implement.
 - Doesn't assume relationships between words.
-
 ### ❌ Cons
-
 - **Sparse and inefficient**: Mostly zeros, especially with large vocabularies.
 - **No semantic meaning**: It treats all words as equally unrelated (no similarity between, say, “cat” and “dog”).
 - no cosine similarity and eucledian dis always $\sqrt{ 2 }$
-
-# ✅ **Distributed Representation**
+#  ✅ **Distributed Representation**
 
 A **distributed representation** of a word is a **dense vector** (usually low-dimensional) where:
 
-- Each dimension captures **some aspect of the word’s meaning**
+- Each dimension captures **some aspect of the word’s meaning**    
 - Similar words have **similar vectors**.
 
 > ⚠️ Contrast with **one-hot vectors**, which are **sparse**, high-dimensional, and have no inherent meaning or similarity.
 
 Distributed representations can be:
-
 - Learned from **co-occurrence statistics** (e.g. GloVe)
 - Learned via **neural prediction models** (e.g. Word2Vec)
 
@@ -73,9 +62,7 @@ Distributed representations can be:
 This is a large matrix that counts how often each word appears near every other word.
 
 ### Example:
-
 Suppose you have the sentence:
-
 > "The cat sat on the mat."
 
 You could count how often each word appears within a **window size** (e.g., ±2) of each other.
@@ -87,16 +74,15 @@ You could count how often each word appears within a **window size** (e.g., ±2)
 |sat|1|1|0|1|0|
 |on|1|0|1|0|1|
 |mat|1|0|0|1|0|
-So the row vector for "cat" is its **context**: \[1, 0, 1, 0, 0]
+So the row vector for "cat" is its **context**: [1, 0, 1, 0, 0]
 
-## 🔄 **PPMI: Positive Pointwise Mutual Information**
+##  🔄 **PPMI: Positive Pointwise Mutual Information**
 
 **Raw co-occurrence counts** are not ideal — they’re biased toward high-frequency words. So we **weight** them with **PMI** (Pointwise Mutual Information):
 
-$PMI=X=\log \frac{count(w,c)}{count(w).count(c)}.N$
+$$PMI=X=\log \frac{count(w,c)}{count(w).count(c)}.N$$
 Then we use **PPMI** (Positive PMI) to avoid negative values:
-
-$$$PPMI=\begin{cases}
+$$PPMI=\begin{cases}
 PMI, PMI>0 \\
 0, \text{ otherwise}
 \end{cases}$$
@@ -186,9 +172,13 @@ Would you like to see how to implement CBOW or Skip-Gram in code or using librar
 # Follow up
 `````tabs
 tab: Next Lectures
-| File | created |
-| ---- | ------- |
-
+```dataview
+TABLE created
+FROM #
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
 ```dataview
 TABLE created
@@ -201,4 +191,3 @@ LIMIT 5
 ---
 # References
 undefined
-$$$

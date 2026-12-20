@@ -11,10 +11,6 @@ cover:
 status: active
 priority: 3
 mode: Full Mode
-"- [Rough Total Estimate": 3 Months]
-"- [Buffer Rule": 25%]
-"\n# Budget\n- [Pricing Model": Fixed / Hourly / Monthly]
-"- [Ad-hoc Rule": Add to backlog, Impact cost and timeline]
 Rough Total Estimate: 3 Months
 Buffer Rule: 25%
 Pricing Model: Fixed / Hourly / Monthly
@@ -22,13 +18,11 @@ Ad-hoc Rule: Add to backlog, Impact cost and timeline
 ---
 
 # Overview
-
-- \[Name::{{Name}}]
-- \[Description::{{Description}}]
-- \[ORG::{{URL}}]
-- \[Contract::{{URL}}]
-- \[Project Type::{{Type}}]
-
+- [Name::{{Name}}]
+- [Description::{{Description}}]
+- [ORG::{{URL}}]
+- [Contract::{{URL}}]
+- [Project Type::{{Type}}]
 # Stakeholder Description
 
 | Name | Role | Influence | Contacts | Notes |
@@ -38,11 +32,9 @@ Ad-hoc Rule: Add to backlog, Impact cost and timeline
 # Goals / Outcomes
 
 **Purpose (Primary Goal)**
-
 > Why This Exists?
 
 **Sub Goal**
-
 - [ ] {{GOAL1}}
 - [ ] {{GOAL2}}
 - [ ] {{GOAL3}}
@@ -56,7 +48,6 @@ Ad-hoc Rule: Add to backlog, Impact cost and timeline
 | API response    | Outcome | 100ms   | 10ms          | monthly |
 
 **Definition of Done**
-
 > When this project is considered complete?
 
 # Risks
@@ -69,28 +60,25 @@ Ad-hoc Rule: Add to backlog, Impact cost and timeline
 | Compliance          | Legal Risk with business | extra time required                  |
 
 # Time
-
-- \[Daily Working Hours::{{4 Hrs}}]
-- \[Availability Constraints::{{Weekdays}}]
-- \[Rough Total Estimate:: 3 Months]
-- \[Buffer Rule:: 25%]
+- [Daily Working Hours::{{4 Hrs}}]
+- [Availability Constraints::{{Weekdays}}]
+- [Rough Total Estimate:: 3 Months]
+- [Buffer Rule:: 25%]
 
 # Budget
+- [Pricing Model:: Fixed / Hourly / Monthly]
+- [Ad-hoc Rule:: Add to backlog, Impact cost and timeline]
 
-- \[Pricing Model:: Fixed / Hourly / Monthly]
-- \[Ad-hoc Rule:: Add to backlog, Impact cost and timeline]
-
-_Invoice Tracker_
+*Invoice Tracker*
 
 | Invoice ID | Date | Amount | Due Date | Status  | Paid On |
 | ---------- | ---- | ------ | -------- | ------- | ------- |
 | INV001     |      |        |          | pending |         |
 
 # Communication
-
-- \[Communication Channel::{{Channel}}]
-- \[Meetings::{{Zoom/Meet/etc}}]
-- \[Sprint Duration::15 Days]
+- [Communication Channel::{{Channel}}]
+- [Meetings::{{Zoom/Meet/etc}}]
+- [Sprint Duration::15 Days]
 
 | Meetings        | Cadence              | Purpose                       | Duration | status    | Invite |
 | --------------- | -------------------- | ----------------------------- | -------- | --------- | ------ |
@@ -99,30 +87,27 @@ _Invoice Tracker_
 | Sprint Planning | Start of sprint      | what to do in upcoming spring | 30 mins  | pending   |        |
 | Demo            | End of sprint        | show case progress            | 30 mins  | pending   |        |
 | Retro           | End of sprint        | Improvements that can be made | 15 mins  | pending   |        |
-
 # Access and Infrastructure
-
-_Accounts and Access_
+*Accounts and Access*
 
 | Service | Owner  | Account Type | Status  |
 | ------- | ------ | ------------ | ------- |
 | AWS     | Client | IAM          | pending |
 | Github  | Client | Collaborator | pending |
 | Domain  | Client | Full Access  | pending |
-_Infrastructure Cost_
+*Infrastructure Cost*
 
 | Service | Usage    | Estimated Cost (Monthly) | Notes |
 | ------- | -------- | ------------------------ | ----- |
 | AWS EC2 | t2.micro | ₹                        |       |
 | S3      | Storage  | ₹                        |       |
 | Domain  | Yearly   | ₹                        |       |
-_Ownership Notes_
-
+*Ownership Notes*
 - All accounts owned by client
 - Access provided via roles (not personal accounts)
 - Handover required after completion
 
-_Environments_
+*Environments*
 
 | ENV     | URL |
 | ------- | --- |
@@ -131,18 +116,27 @@ _Environments_
 | Dev     |     |
 
 ---
-
-## References
-
-```tabs
+##  References
+~~~~tabs
 tab: Recent Meeting Notes
-| File | date | attendees |
-| ---- | ---- | --------- |
-
+```dataview
+TABLE date, attendees
+FROM "<% tp.file.folder() %>"
+SORT due_date DESC
+LIMIT 5
+```
 tab: Documents
-
+```dataview
+list
+from #document
+where project="<% tp.file.title %>"
+```
 tab: Resources
-~
+```dataview
+list
+from #resource
+where project="<% tp.file.title %>"
+~~~~
 
 <%await tp.file.move("PARA/Projects/PARA")%>
 
@@ -159,4 +153,3 @@ frontmatter.created = date
 });  
 });  
 %>
-```

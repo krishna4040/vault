@@ -16,6 +16,7 @@ cover:
 type: literature
 ---
 
+
 ```mermaid
 flowchart LR
     API@{shape: flag, label: API gateway}
@@ -53,6 +54,8 @@ flowchart LR
     s1 & s2 & s3 --> kafka
 ```
 
+
+
 ---
 
 # Database Scaling
@@ -75,7 +78,11 @@ Horizontal partitioning is recommended over vertical partitioning
 
 ![[System/Assets/uzpeyk6v.bmp]]
 
+  
+
 ![[System/Assets/we7h7ney.bmp]]
+
+  
 
 ## Challenges
 

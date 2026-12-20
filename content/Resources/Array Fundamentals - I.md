@@ -17,23 +17,17 @@ type: permanent
 ---
 
 # Representation
-
 An array stores sequence of elements of the same type in a contiguous block of memory.
 
 For an array $A$ with Base Address $B$, element size $w$, and zero-based index $i$:
-
 $$
 Address(A[i]) = B+i\times w
 $$
-
 **Properties**
-
 - Direct Access by index takes constant time
 - Elements are stored contiguously
 - inserting or removing elements in middle generally requires shifting elements
-
 # Indexing
-
 For an Array containing $n$ elements, valid indices are $0\leq i<n$
 
 | Expression  | Meaning                               |
@@ -43,12 +37,10 @@ For an Array containing $n$ elements, valid indices are $0\leq i<n$
 | $A[i]$      | Element at index `i`                  |
 | $A[i\pm 1]$ | Next and Prev element, if they exists |
 | $A[n-1-i]$  | Symmetric Pair of $A[i]$              |
-
 # Traversal
-
 Traversal means visiting elements systematically to read, process or modify them.
 
-````tabs
+`````tabs
 tab: Standard
 ```cpp
 for (int i=0; i < n; ++i) {}
@@ -61,10 +53,8 @@ tab: Range based
 ```cpp
 for (int x: arr) {}
 ```
-````
-
+`````
 # Insertion
-
 Insertion places a new element at a specified position
 
 ```cpp
@@ -76,14 +66,13 @@ void insert(int arr[], int &n, int cap, int pos, int val) {
 }
 ```
 
+
 | Position  | Time Complexity |
 | --------- | --------------- |
 | Beginning | $O(n)$          |
 | Middle    | $O(n)$          |
 | Last      | $O(1)$          |
-
 # Deletion
-
 Deletion removes an element at index p. elements to its right shift left to fill the gap
 
 ```cpp
@@ -94,14 +83,13 @@ void delete(int arr[], int &n, int pos, int val) {
 }
 ```
 
+
 | Position  | Time   |
 | --------- | ------ |
 | Beginning | $O(n)$ |
 | Middle    | $O(n)$ |
 | End       | $O(1)$ |
-
 # Dynamic Arrays
-
 ```cpp
 #include <iosteam>
 #include <vector>
@@ -111,6 +99,7 @@ int main() {
   vector<int> v = {1, 2, 3};
 }
 ```
+
 
 | Operation         | Complexity |
 | ----------------- | ---------- |

@@ -21,21 +21,15 @@ type: literature
 ---
 
 # Rank Of A Matrix
-
-Let A be a mXn real matrix the rank of A is defined as $rank(A)=dim(range(A))$
+Let A be a mXn real matrix the rank of A is defined as $$rank(A)=dim(range(A))$$
 It is the number of LI rows or columns of the matrix A
-
 ## Properties of Rank
-
 - rank(A^T) = rank(A)
 - rank(PAQ) = rank(A) for invertible matrices P and Q
 - rank(AB) <= min{rank(A),rank(B)}
-
 # Rank and Matrix Factorization
-
-Let B = {b1,b2,...,br} be a subset of Rm with rank(A)=r be a basis of range(A). Then each column of A = \[a1, a2, ..., an] can be expressed as a linear combination of B.
-
-$$$\begin{bmatrix}
+Let B = {b1,b2,...,br} be a subset of Rm with rank(A)=r be a basis of range(A). Then each column of A = [a1, a2, ..., an] can be expressed as a linear combination of B.
+$$\begin{bmatrix}
 a_{1} & a_{2} & \dots & a_{n}
 \end{bmatrix} = \begin{bmatrix}
 b_{1} & b_{2} & \dots & b_{r}
@@ -75,26 +69,23 @@ $$\frac{||A_{k}||_{F}^{2}}{||A||^{2}_{F}}=\frac{\sigma_{1}^{2}+\sigma_{2}^{2}+\d
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                                            | created        |
-| ------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Principal Component Analysis - I.md\|Principal Component Analysis - I]]                                             | April 02, 2025 |
-| [[Resources/PCA  Derivation and Examples.md\|PCA  Derivation and Examples]]                                                     | April 02, 2025 |
-| [[Resources/Linear Discriminant Analysis.md\|Linear Discriminant Analysis]]                                                     | April 02, 2025 |
-| [[Resources/Least Square Approximation and Minimum Normed Solution.md\|Least Square Approximation and Minimum Normed Solution]] | April 04, 2025 |
-| [[Resources/Linear and Multiple Regression-I.md\|Linear and Multiple Regression-I]]                                             | April 04, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                        | created        |
-| ----------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Singular Value Decomposition.md\|Singular Value Decomposition]]                                 | April 02, 2025 |
-| [[Resources/Spectral Decomposition.md\|Spectral Decomposition]]                                             | April 02, 2025 |
-| [[Resources/Special matrices and Properties.md\|Special matrices and Properties]]                           | April 02, 2025 |
-| [[Resources/Eigenvalues and Eigenvectors.md\|Eigenvalues and Eigenvectors]]                                 | April 02, 2025 |
-| [[Resources/Orthogonal Complement and Projection Mapping.md\|Orthogonal Complement and Projection Mapping]] | March 31, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 ---
 # References
 
 ![](https://www.youtube.com/watch?v=eNQioelqxHo)
-$$$

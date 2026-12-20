@@ -23,7 +23,6 @@ type: literature
 # Browser
 
 # How Browser works?
-
 ```mermaid
 sequenceDiagram
     participant User
@@ -60,27 +59,25 @@ sequenceDiagram
 ```
 
 ---
-
 # Follow up
-
-```tabs
+`````tabs
 tab: Next Lectures
-| File | created |
-| ---- | ------- |
-
-tab: Previous Lectures
-| File                                                                        | created           |
-| --------------------------------------------------------------------------- | ----------------- |
-| [[Resources/Web servers and API gateways.md\|Web servers and API gateways]] | February 08, 2025 |
-| [[Resources/Authentication.md\|Authentication]]                             | October 11, 2025  |
-| [[Resources/API gateway.md\|API gateway]]                                   | February 19, 2025 |
-| [[Resources/Thunder herd effect.md\|Thunder herd effect]]                   | February 19, 2025 |
-| [[Resources/JWT.md\|JWT]]                                                   | February 19, 2025 |
-
+```dataview
+TABLE created
+FROM #system-design 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
 ```
-
+tab: Previous Lectures
+```dataview
+TABLE created
+FROM #system-design 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
+`````
 ---
-
 # References
-
-![](https://www.youtube.com/watch?v=5rLFYtXHo9s\&t=1689s)
+![](https://www.youtube.com/watch?v=5rLFYtXHo9s&t=1689s)

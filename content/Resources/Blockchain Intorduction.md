@@ -18,7 +18,6 @@ type: literature
 # Intro
 
 ## What is Blockchain?
-
 - A blockchain runs on a computers worldwide
 - Each system stores data and transactions in an immutable shared ledger (document)
 - we say its immutable but techically its difficult to change state
@@ -26,12 +25,10 @@ type: literature
 - so basically blockchain is a distributed immutable database or ledger to store data and transactions
 
 ## Blockchain clients
-
 - anyone can run blockchain network by using open source known as blockchain clients
 - any machine running a client is called node
 
 ## Applications
-
 - cryptocurrencies
   - L1, L0, L3 cryptocurrencies
 - DAAPs/DAOs using smart contract aka web3 blockchains
@@ -44,14 +41,13 @@ type: literature
   - supply chain authenticity
   - voting to eliminate election fraud
 - A Partial DAAP
-  A business can earn profit in Web3, but not through full decentralization.
-  The winning formula is a hybrid model: centralized business logic and monetization, combined with decentralized components like
-  wallets, tokens, and smart contracts. This is what exchanges, casinos, marketplaces, and wallets all do.
+A business can earn profit in Web3, but not through full decentralization.
+The winning formula is a hybrid model: centralized business logic and monetization, combined with decentralized components like 
+wallets, tokens, and smart contracts. This is what exchanges, casinos, marketplaces, and wallets all do.
 
 # Working
 
 ## How Blockchain works?
-
 ```mermaid
 flowchart LR
 A[Bitcoin Blockchain]
@@ -64,7 +60,6 @@ A -->|stores| B -->|full| H -->|results| BHH -->|Added| BH -->|Encrypted| A
 ```
 
 ## Transaction Process
-
 ```mermaid
 sequenceDiagram
     participant User
@@ -103,26 +98,21 @@ sequenceDiagram
 ```
 
 ### When is a valid hash found by a miner?
-
 It is when the hash found by miner has the difficulty less than or equal to given difficulty of the transactoin block, so he guesses the nonce and extran nonce to guess the valid hash
 
 ### Nonce and Extra Nonce
-
 short for number used once. The nonce is like a guess. Its like revese hashing, hashing can only be reversed by guessing
 Miners keep changing this guess over and over, It’s just a number that miners change repeatedly to try to get the winning result.
 
 ### Consensus
-
 Consensus is the method used so that all nodes agree on a single, valid chain.
 Different blockchains use different mechanisms:
-
 - Proof of Work (PoW)
 - Proof of Stake (PoS)
-  Every blockchain consensus mechanism — Proof of Work, Proof of Stake, DPoS, BFT, etc. — is built from two core components:
-
+Every blockchain consensus mechanism — Proof of Work, Proof of Stake, DPoS, BFT, etc. — is built from two core components:
 1. Sybil Resistance Mechanism
 2. Chain Selection Rule (Fork-Choice Rule)
-   These two together ensure that the network is secure, decentralized, and can agree on a single chain of blocks.
+These two together ensure that the network is secure, decentralized, and can agree on a single chain of blocks.
 
 **Sybil Resistance Mechanism**
 A “Sybil attack” happens when someone creates a large number of fake identities (nodes) to gain majority influence in the network.
@@ -138,7 +128,7 @@ Which chain do we consider the “true” one? This determines how the blockchai
 
 | Consensus Type / Blockchain                   | Fork-Choice Rule                                   | How It Works                                                                                                                                                    | Why It Matters                                                                                               |
 | --------------------------------------------- | -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| **Proof of Work**                   | **Longest Chain with Most Cumulative Work**        | Nodes choose the chain with the highest total accumulated hashpower, _not just number of blocks_.                                                               | Ensures attackers must outperform total network hashpower to reorganize blocks; prevents easy double-spends. |
+| **Proof of Work**                   | **Longest Chain with Most Cumulative Work**        | Nodes choose the chain with the highest total accumulated hashpower, *not just number of blocks*.                                                               | Ensures attackers must outperform total network hashpower to reorganize blocks; prevents easy double-spends. |
 | **Proof of Stake** | **LMD-GHOST + Casper FFG Finality**                | **LMD-GHOST:** Picks chain with highest stake-weighted attestations. <br> **Casper FFG:** Finalizes blocks when ≥2/3 validators sign, making them irreversible. | Provides fast convergence + strong finality; prevents long-range attacks and deep reorgs.                    |
 
 **Comparing popular blockchains on the basis of consensus**
@@ -150,7 +140,7 @@ Which chain do we consider the “true” one? This determines how the blockchai
 | **Block Production**                   | Miners solve PoW puzzles                    | Validators propose blocks in assigned slots                             | Leaders produce blocks in scheduled slots                         |
 | **Fork Occurrence**                    | Frequent temporary forks                    | Short-lived forks possible, resolved via LMD-GHOST                      | Possible during network desync; resolved by BFT voting + lockouts |
 | **Fork-Choice Rule (Chain Selection)** | **Longest chain with most cumulative work** | **LMD-GHOST** (stake-weighted heaviest chain) + **Casper FFG finality** | **Stake-weighted voting + Lockouts** (Tower BFT)                  |
-| **Finality Model**                     | _Probabilistic_ (6 confirmations)           | _Economic Finality_ (≥2/3 validators sign checkpoint)                   | _Probabilistic + BFT finality_ via lockouts                       |
+| **Finality Model**                     | *Probabilistic* (6 confirmations)           | *Economic Finality* (≥2/3 validators sign checkpoint)                   | *Probabilistic + BFT finality* via lockouts                       |
 | **Attack Cost**                        | Control >50% of global hashpower            | Control ≥33% stake to halt finality; ≥66% to finalize malicious blocks  | Control large stake + break lockout rules                         |
 | **Double-Spend Resistance**            | Very strong (requires huge hashpower)       | Very strong (slashing prevents long-range attacks)                      | Strong (validators locked out from switching forks)               |
 | **Energy Usage**                       | Very high                                   | Extremely low                                                           | Low                                                               |
@@ -169,8 +159,8 @@ Which chain do we consider the “true” one? This determines how the blockchai
 | **Storage Incentives**        | Filecoin/Sia/Arweave | Reward decentralized data storage             |
 | **Bridge/Relayer Incentives** | Cross-chain networks | Secure and maintain interoperability          |
 
-# Structure
 
+# Structure
 ```mermaid
 flowchart TD
     A[Block] --> B[Block Header]
@@ -189,12 +179,10 @@ flowchart TD
 ```
 
 # Blockchain Interoperability
-
 Blockchain Interoperability refers to the ability of different blockchain networks to communicate, exchange data, and transfer assets with
 each other, even though they may have different architectures, consensus mechanisms, and rules.
 
 ## Types
-
 | Type of Interoperability                        | What It Enables                                                        | How It Works (Simplified)                                                   | Examples of Systems/Bridges                              |
 | ----------------------------------------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------- |
 | **1️⃣ Asset Transfer (Token Interoperability)** | Moving tokens from one chain to another                                | Lock assets on Chain A → Mint wrapped assets on Chain B                     | Wormhole, Polygon Bridge, Avalanche Bridge               |
@@ -202,7 +190,6 @@ each other, even though they may have different architectures, consensus mechani
 | **3️⃣ Smart Contract Interoperability**         | A smart contract on Chain A directly calls a smart contract on Chain B | Cross-chain function calls enabling unified multi-chain dApps               | LayerZero, Axelar, Polkadot XCM, IBC-based ICS contracts |
 
 ## How Interoperability works
-
 | Method                                   | How It Works                                                                  | Strengths                                     | Weaknesses                                                       | Examples                                                |
 | ---------------------------------------- | ----------------------------------------------------------------------------- | --------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------- |
 | **Method 1: Trusted Bridges**            | Use relayers/oracles to verify events between chains                          | Fast, widely supported                        | Requires trust in operators; most bridge hacks target this model | Multichain, Wormhole (partially trusted), older bridges |
@@ -210,12 +197,10 @@ each other, even though they may have different architectures, consensus mechani
 | **Method 3: Messaging Protocols**        | Network of validators/relayers pass messages between chains                   | Supports both data + token transfer; flexible | Security depends on validator set                                | LayerZero, Axelar, Wormhole (guardian network)          |
 
 # Storage Mechanism
-
-Decentralized storage in the blockchain ecosystem refers to systems that store data across many distributed nodes, instead of keeping it on
+Decentralized storage in the blockchain ecosystem refers to systems that store data across many distributed nodes, instead of keeping it on 
 a single centralized server.
 Because blockchains themselves cannot store large data (block gas limits, high cost).
 So systems like IPFS, Filecoin, Arweave, and Storj store:
-
 - Application data
 - NFTs metadata
 - Smart contract files
@@ -223,7 +208,7 @@ So systems like IPFS, Filecoin, Arweave, and Storj store:
 
 | Network              | Type                                      | Key Idea                                              | Strength                                     |
 | -------------------- | ----------------------------------------- | ----------------------------------------------------- | -------------------------------------------- |
-| **IPFS**             | Peer-to-peer file system                  | Addresses files by _content hash_ instead of location | Fast retrieval, foundation of Web3 storage   |
+| **IPFS**             | Peer-to-peer file system                  | Addresses files by *content hash* instead of location | Fast retrieval, foundation of Web3 storage   |
 | **Filecoin**         | Blockchain + incentives on top of IPFS    | Miners earn FIL for storing files provably            | Verifiable storage guarantees, huge capacity |
 | **Arweave**          | Permanent storage (PermaWeb)              | Pay once → store forever                              | Long-term immutable storage                  |
 | **Storj**            | Distributed cloud storage                 | Encrypted file sharding across global nodes           | Privacy & reliability, enterprise-friendly   |
@@ -231,7 +216,6 @@ So systems like IPFS, Filecoin, Arweave, and Storj store:
 | **Swarm (Ethereum)** | Native decentralized storage for Ethereum | Incentive layer with BZZ token                        | Ethereum-aligned decentralized web           |
 
 # Crypto Wallets
-
 A crypto wallet is a tool (software or hardware) that stores your private keys and lets you send, receive, and manage cryptocurrencies.
 
 ## Types
@@ -248,7 +232,6 @@ A crypto wallet is a tool (software or hardware) that stores your private keys a
 | **Exchange Wallet**       | Hot      | Custodial     | Beginners                    | Binance, Coinbase |
 
 # Blochain oracles
-
 Blockchain oracles are systems that allow blockchains and smart contracts to access external, real-world data that is not natively available on the blockchain.
 Blockchains themselves cannot directly fetch external information — they are isolated for security reasons.
 Oracles act as a bridge between the blockchain and the outside world.
@@ -257,18 +240,16 @@ Oracles act as a bridge between the blockchain and the outside world.
 Hybrid smart contracts are smart contracts that combine on-chain code (blockchain logic) with off-chain data and computation (via oracles).
 
 ## Types
-
 | Oracle Type                               | What It Does                                            | Examples of Data                                    | Used By / Examples                          |
 | ----------------------------------------- | ------------------------------------------------------- | --------------------------------------------------- | ------------------------------------------- |
-| **Inbound Oracle**                        | Brings off-chain data _into_ the blockchain             | Price feeds, weather, flight delays                 | Chainlink price feeds, API3 dAPIs           |
-| **Outbound Oracle**                       | Sends blockchain events _out_ to real-world systems     | Smart contract triggers IoT, bank API notifications | IoT systems, payment gateways               |
+| **Inbound Oracle**                        | Brings off-chain data *into* the blockchain             | Price feeds, weather, flight delays                 | Chainlink price feeds, API3 dAPIs           |
+| **Outbound Oracle**                       | Sends blockchain events *out* to real-world systems     | Smart contract triggers IoT, bank API notifications | IoT systems, payment gateways               |
 | **Cross-Chain / Interoperability Oracle** | Transfers data or messages between blockchains          | State proofs, token transfers, cross-chain calls    | LayerZero, Axelar, Wormhole, Chainlink CCIP |
 | **Decentralized Oracle**                  | Uses multiple independent nodes to supply trusted data  | Price feeds, randomness, aggregated market data     | Chainlink, Pyth Network, Witnet             |
 | **Centralized Oracle**                    | Single entity provides data                             | One server posting price feed                       | Custom APIs, enterprise systems             |
 | **Computation Oracle**                    | Performs off-chain computation & sends verified results | Random numbers (VRF), heavy calculations            | Chainlink VRF, Chainlink Functions          |
 
 ## Examples
-
 | Oracle Network                    | Specialization                                                           |
 | --------------------------------- | ------------------------------------------------------------------------ |
 | **Chainlink**                     | Decentralized data feeds, VRF (randomness), CCIP (cross-chain messaging) |
@@ -279,7 +260,6 @@ Hybrid smart contracts are smart contracts that combine on-chain code (blockchai
 | **LayerZero / Axelar / Wormhole** | Cross-chain messaging & interoperability oracles                         |
 
 # Reference
-
 - [introduction-video](https://youtu.be/4ff9esY_4aU)  [introduction-article](https://www.investopedia.com/terms/b/blockchain.asp)
 - [proof of work based consensus and working](https://www.youtube.com/watch?v=bBC-nXj3Ng4)
 - [wallet](https://www.youtube.com/watch?v=SQyg9pyJ1Ac)

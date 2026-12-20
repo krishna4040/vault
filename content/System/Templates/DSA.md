@@ -18,16 +18,16 @@ type: permanent
 ---
 
 <%await tp.file.move("Resources/PARA")%>
-<%\*
-tp.hooks.on\_all\_templates\_executed(async () => {\
-const file = tp.file.find\_tfile(tp.file.path(true));\
+<%*
+tp.hooks.on_all_templates_executed(async () => {  
+const file = tp.file.find_tfile(tp.file.path(true));  
 let title = await tp.system.prompt("Resource Title:")
 let description = await tp.system.prompt("Description:")
 let lecture = await tp.system.prompt("lecture:")
 let date = await tp.date.now()
 let type = await tp.system.prompt("Type of DSA Note:")
 
-await tp.app.fileManager.processFrontMatter(file,(frontmatter) => {\
+await tp.app.fileManager.processFrontMatter(file,(frontmatter) => {  
 frontmatter.description = description
 frontmatter.tags = frontmatter.tags.filter(tag => tag != 'template')
 frontmatter.tags.push(type)

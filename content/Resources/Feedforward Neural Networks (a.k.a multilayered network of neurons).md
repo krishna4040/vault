@@ -20,9 +20,7 @@ type: literature
 ---
 
 # FNN
-
 ![[System/Assets/Pasted image 20250422025718.png]]
-
 - The input to the network is an n dimensional vector
 - The network contains L-1 hidden layers having n neurons each
 - Finally, there is one outpyt layer containing k neurons
@@ -31,12 +29,12 @@ type: literature
 - $W_{i}\epsilon \mathbb{R}^{n\times n}$ and $b_{i}\epsilon \mathbb{R}^{n}$ are the weight and bias between layers i-1 and i, we need n weights to connect n inputs/ neurons of previous layer to n neurons of next layer so $W_{i}$ is $n\times n$ matrix and there is one bias corrosponding to each neuron at each level
 - $W_{L}\epsilon \mathbb{R}^{n\times k}$ and $b_{L}\epsilon \mathbb{R}^{k}$ are the weight and bias between the last hidden layer and the output layer
 - The pre-activation and activation at layer $i$ is given by
-  $[a_{i}]_{n\times 1}=[b_{i}]_{n\times 1}+[W_{i}]_{n\times n}[h_{i-1}]_{n\times1}$
-  $[h_{i}]_{n\times 1}=g([a_{i}]_{n\times 1})$
-  where g is called the activation function
+$$[a_{i}]_{n\times 1}=[b_{i}]_{n\times 1}+[W_{i}]_{n\times n}[h_{i-1}]_{n\times1}$$
+$$[h_{i}]_{n\times 1}=g([a_{i}]_{n\times 1})$$
+where g is called the activation function
 - The output at layer i is given by
-  $f(x)=[h_{L}]_{k\times1}=O([a_{L}]_{k\times 1})$
-  where O is the output activation function
+$$f(x)=[h_{L}]_{k\times1}=O([a_{L}]_{k\times 1})$$
+where O is the output activation function
 
 **The ML setup for FNN**
 Data → $\{ x_{i}, y_{i} \}^{N}_{i=1}$
@@ -45,35 +43,30 @@ Parameters → $\theta=W_{1},\dots,W_{L},b_{1},\dots,b_{L}, (L=3)$
 Algorithm → GD with backpropogation
 Loss function → $\mathcal{L}(\theta)= min \frac{1}{N}\sum_{i=1}^{N}(\hat{y}_{i}-y_{i})^{2}$
 
-$a_{i}^{l}=w_{ji}.x_{j}+b_{i}$
+$$a_{i}^{l}=w_{ji}.x_{j}+b_{i}$$
+
 
 ---
-
 # Follow up
-
-```tabs
+`````tabs
 tab: Next Lectures
-| File                                                                                                                                          | created        |
-| --------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Learning Paramters of Feedforward Neural Networks (Intuition).md\|Learning Paramters of Feedforward Neural Networks (Intuition)]] | April 22, 2025 |
-| [[Resources/Output functions and Loss functions.md\|Output functions and Loss functions]]                                                     | April 22, 2025 |
-| [[Resources/Backpropagation (Intuition).md\|Backpropagation (Intuition)]]                                                                     | April 23, 2025 |
-| [[Resources/Backpropagation Computing Gradients.md\|Backpropagation Computing Gradients]]                                                     | April 23, 2025 |
-| [[Resources/Backpropagation Pseudo code.md\|Backpropagation Pseudo code]]                                                                     | April 23, 2025 |
-
-tab: Previous Lectures
-| File                                                                                                                                          | created        |
-| --------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Representation Power of Multilayer Network of Sigmoid Neurons.md\|Representation Power of Multilayer Network of Sigmoid Neurons]] | April 21, 2025 |
-| [[Resources/Learning Parameters Gradient Descent.md\|Learning Parameters Gradient Descent]]                                                   | April 21, 2025 |
-| [[Resources/Learning Parameters (Infeasible) guess work.md\|Learning Parameters (Infeasible) guess work]]                                     | April 21, 2025 |
-| [[Resources/A typical Supervised Machine Learning Setup.md\|A typical Supervised Machine Learning Setup]]                                     | April 21, 2025 |
-| [[Resources/Sigmoid Neuron.md\|Sigmoid Neuron]]                                                                                               | April 21, 2025 |
-
+```dataview
+TABLE created
+FROM #DL
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
 ```
+tab: Previous Lectures
+```dataview
+TABLE created
+FROM #DL
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
+`````
 
 ---
-
 # References
-
-![](https://www.youtube.com/watch?v=AASR9rOzhhA\&list=PLEAYkSg4uSQ1r-2XrJ_GBzzS6I-f8yfRU\&index=24\&t=446s)
+![](https://www.youtube.com/watch?v=AASR9rOzhhA&list=PLEAYkSg4uSQ1r-2XrJ_GBzzS6I-f8yfRU&index=24&t=446s)

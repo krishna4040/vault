@@ -17,7 +17,6 @@ type: literature
 
 GNU protect guard is a command line utility to manage public and private keys across internet
 it enables us to
-
 - create public and private keys
 - provide a symmetric encryption over private key using pass phrase
 - send public keys to a gnu remote server
@@ -28,11 +27,8 @@ it enables us to
 - used for password encryption in utilities like pass and gopass
 
 ---
-
 # Connected Ideas
 
 ---
-
 # References / Sources
-
 [Docs](https://www.gnupg.org/documentation/)

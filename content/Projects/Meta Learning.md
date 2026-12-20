@@ -18,12 +18,10 @@ priority: 3
 ---
 
 # Overview
-
-- \[Name::Meta Learning]
-- \[Description::Learning how to learn and build new skills]
+- [Name::Meta Learning]
+- [Description::Learning how to learn and build new skills]
 
 # Roadmap (Syllabus)
-
 Detailed Roadmap
 
 **Milestones**
@@ -37,7 +35,6 @@ Detailed Roadmap
 | API response    | Outcome | 100ms   | 10ms          | monthly |
 
 **Definition of Done**
-
 > When this project is considered complete?
 
 # Resources

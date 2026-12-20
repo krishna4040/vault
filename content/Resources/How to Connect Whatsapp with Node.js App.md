@@ -15,7 +15,7 @@ reference:
 type: literature
 ---
 
-The project’s website can be found at <https://wwebjs.dev/>
+The project’s website can be found at [https://wwebjs.dev/](https://wwebjs.dev/)
 
 In the following steps we will use this library to create a sample Node.js application that connects simple whatsapp from scratch. Here you can find basic information and additional documentation of whatsapp-web.dev.
 
@@ -119,7 +119,7 @@ Here we’re registering on event handler function for the message event type. T
 
 ## Step 6: Replying to messages
 
-From the last example you could also learn how to send messages as a reply to a received message. The logic which is implemented here is checking if a message text “!hello” has been received. If this is true, we’re making use of the _message.reply_ method to send back an answer to the message sender.
+From the last example you could also learn how to send messages as a reply to a received message. The logic which is implemented here is checking if a message text “!hello” has been received. If this is true, we’re making use of the *message.reply* method to send back an answer to the message sender.
 
 We could also send back a normal message (not as a reply) by simple using the client.sendMessage method instead.
 
@@ -127,8 +127,8 @@ We could also send back a normal message (not as a reply) by simple using the cl
 client.sendMessage(message.from, 'Thanks for sending a test message!');
 ```
 
-In this case the method is expecting two parameters: first we need to specify to whom the message should be sent. As the message should be send to the sender of the original message we can simple use _message.form_ here. The second parameter contains the message text as a string.
+In this case the method is expecting two parameters: first we need to specify to whom the message should be sent. As the message should be send to the sender of the original message we can simple use *message.form* here. The second parameter contains the message text as a string.
 
-Here’s for example code: <https://github.com/fikri-batawi/node-whatsapp-web>
+Here’s for example code: [https://github.com/fikri-batawi/node-whatsapp-web](https://github.com/fikri-batawi/node-whatsapp-web)
 
 Please Clap if you liked!

@@ -21,29 +21,24 @@ type: literature
 ---
 
 # Basis
-
 Application in ML:
-
 - we need to represent feature vectors as a linear combination of the set of linearly independent vectors or orthogonal vectors.
 - we need to represent all the vectors of the feature space of our datasets as the linear combination of these vectors
-  These vector form a basis for the feature space.
-  The concept Is really important in case of _dimensional reduction_ or the _dictionary learning algorithms_, further all _wavelet based algorithms_ approximate a continuous function by a set of orthogonal basis functions generated from the mother wavelet
+These vector form a basis for the feature space.
+The concept Is really important in case of *dimensional reduction* or the *dictionary learning algorithms*, further all *wavelet based algorithms* approximate a continuous function by a set of orthogonal basis functions generated from the mother wavelet
 
 **Definition**
 Let V(F) be a vector space. A basis for V is a set of linearly independent vectors in V which spans the vector space V.
-
 - The space V is finite-dimensional if it has a finite basis
 - A vector in basis is called basis vector
 
 **Standard Basis**
-
 - standard basis for R2 is S={(1,0),(0,1)}
 - standard basis for R3 is S={(1,0,0),(0,1,0),(0,0,1)}
 
 **Basis in matrix**
-$V=\{ M_{22} | \text{ set of all 2 X 2 real matrices } V(R) \text{ forms a vector space } \}$
-
-$$${ \begin{bmatrix}
+$$V=\{ M_{22} | \text{ set of all 2 X 2 real matrices } V(R) \text{ forms a vector space } \}$$
+$$\{ \begin{bmatrix}
 1 & 0 \\
 0 & 0
 \end{bmatrix}, \begin{bmatrix}
@@ -89,25 +84,23 @@ $$dim(S_{1})+dim(S_{2})=dim(S_{1}+S_{2})+dim(S_{1}\cap S_{2})$$
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                        | created        |
-| ----------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Linear Transformations.md\|Linear Transformations]]                                             | March 30, 2025 |
-| [[Resources/Norms and Spaces.md\|Norms and Spaces]]                                                         | March 31, 2025 |
-| [[Resources/Orthogonal Complement and Projection Mapping.md\|Orthogonal Complement and Projection Mapping]] | March 31, 2025 |
-| [[Resources/Eigenvalues and Eigenvectors.md\|Eigenvalues and Eigenvectors]]                                 | April 02, 2025 |
-| [[Resources/Special matrices and Properties.md\|Special matrices and Properties]]                           | April 02, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                              | created        |
-| ------------------------------------------------- | -------------- |
-| [[Resources/Vector Subspace.md\|Vector Subspace]] | March 30, 2025 |
-| [[Resources/Vector Space.md\|Vector Space]]       | March 30, 2025 |
-| [[Resources/Matrix Algebra.md\|Matrix Algebra]]   | March 30, 2025 |
-| [[Resources/Vectors.md\|Vectors]]                 | March 30, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 ---
 # References
 
 ![](https://www.youtube.com/watch?v=Ji6FDYXs1pY)  
-$$$

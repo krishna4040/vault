@@ -17,22 +17,17 @@ type: literature
 ---
 
 # Database Indexing?
-
 Few things we have to understand first, before we see how indexing works.
-
 1. How table data (rows) are actually stored?
 2. What type of indexing present?
 3. understanding the data structure used for indexing and how it works?
 
 # How table data is actually stored?
-
 Table is just a logical representation this is not how the data is stored in the database, this is not the physical representation
-
-- DBMS creates **Data Pages** (generally its 8KB but depends upon DB to DB)
+- DBMS creates __Data Pages__ (generally its 8KB but depends upon DB to DB)
 - Each data page can store multiple table rows in it
 
 ## structure of data page
-
 ```mermaid
 flowchart TD
 subgraph block
@@ -60,7 +55,7 @@ Data ~~~ s2
 Offset ~~~ s3
 ```
 
-so if 1 table is lets say 64 bytes, so in 1 data page we can have ~ 125 DB rows
+so if 1 table is lets say 64 bytes, so in 1 data page we can have \~ 125 DB rows
 
 | Emp ID | Name | Address |
 | ------ | ---- | ------- |
@@ -68,7 +63,6 @@ so if 1 table is lets say 64 bytes, so in 1 data page we can have ~ 125 DB rows
 | 2      | B    | City B  |
 | 3      | C    | City C  |
 | 4      | D    | City D  |
-
 ```mermaid
 block-beta
 columns 3
@@ -95,15 +89,14 @@ R4 --> r4
 ```
 
 DBMS creates and manage these data pages. As for storing 1 table data, it can create many data pages
-These data pages ultimately gets stored in the Data block in **Physical memory** like disk.
+These data pages ultimately gets stored in the Data block in __Physical memory__ like disk.
 
 ## What is Data block?
-
 - Data block is the minimum amount of data which can be read/ write by an IO operation.
-- It is managed by underlying storage system like disk, Data block size can range from _4 kb_ to _32 kb_ (common size is _8 kb_)
+- It is managed by underlying storage system like disk, Data block size can range from *4 kb* to *32 kb* (common size is *8 kb*)
 - so based on the data block size, it can hold 1 or many data page.
 
-DBMS **mapping** the mapping of Data pages and Data Blocks
+DBMS __mapping__ the mapping of Data pages and Data Blocks
 
 | Data Page 1 | Data Block 1 |
 | ----------- | ------------ |
@@ -113,50 +106,39 @@ DBMS **mapping** the mapping of Data pages and Data Blocks
 Remember, DBMS controls Data pages (like what row goes in which page or sequence of pages etc.) but has no control on Data blocks (data blocks can be scattered over the disk)
 
 # Indexing in RDBMS
-
 ## Indexing?
-
 It is used to increase the performance of the database query. so that data can be fetched faster.
 without indexing, DBMS has to iterate each and every table row to find the requested data.
-i.e. _O(N)_, if there are millions of rows, query can take some time to fetch the data.
+i.e. *O(N)*, if there are millions of rows, query can take some time to fetch the data.
 
 ### Which DS provides better time complexity then O(N)
-
-B+ Tree, It provides _O(Log N)_ time complexity for insertion, searching & deletion.
+B+ Tree, It provides *O(Log N)* time complexity for insertion, searching & deletion.
 
 ### How B(Balanced) Trees work?
-
 - it maintains sorted data
 - All leaf are at the same level
 - M order B tree means, each node can have at most M childrens
-- And M-1 keys per node and M pointers which points to M childrens so a total of _2M-1_ entries
-
+- And M-1 keys per node and M pointers which points to M childrens so a total of *2M-1* entries
 #### Example
-
-Lets store the data in 3 order b tree: _9, 33, 75, 41, 98, 214, 126, 55,72_
-
+Lets store the data in 3 order b tree: *9, 33, 75, 41, 98, 214, 126, 55,72*
 ```mermaid
 block-beta
 columns 5
 pointer1 key1 pointer2 key2 pointer3
 ```
-
 - pointer1 < key1
 - pointer2 >= key1 & < key2
 - pointer3 >= key2
-
 ```mermaid
 block-beta
 columns 2
 c1["9"] c2[" "]
 ```
-
 ```mermaid
 block-beta
 columns 2
 c1["9"] c2["33"]
 ```
-
 ```mermaid
 block-beta
 columns 4
@@ -166,7 +148,6 @@ c5["75"] c6[" "]
 c1 --> c3
 c1 --> c5
 ```
-
 ```mermaid
 block-beta
 columns 4
@@ -176,7 +157,6 @@ c5["41"] c6["75"]
 c1 --> c3
 c1 --> c5
 ```
-
 ```mermaid
 block-beta
 columns 12
@@ -189,7 +169,6 @@ c1 --> c5
 c2 --> c5
 c2 --> c7
 ```
-
 ```mermaid
 block-beta
 columns 12
@@ -202,7 +181,6 @@ c1 --> c5
 c2 --> c5
 c2 --> c7
 ```
-
 ```mermaid
 block-beta
 columns 16
@@ -217,7 +195,6 @@ c3 --> c9
 c5 --> c11
 c5 --> c13
 ```
-
 ```mermaid
 block-beta
 columns 16
@@ -234,9 +211,9 @@ c5 --> c13
 ```
 
 > [!info]
-> B+ Trees are similar to B trees, the difference is only the child nodes are also linked together in B+ trees
+B+ Trees are similar to B trees, the difference is only the child nodes are also linked together in B+ trees
 
-**DBMS uses B+ trees to manage its Data pages and rows within that pages**
+__DBMS uses B+ trees to manage its Data pages and rows within that pages__
 Root node or intermediary node hold the value which is used for faster searching the data. Possible that value might have deleted from DB, but it can be used for sorting the tree.
 Leaf node actually holds the indexed column value.
 
@@ -250,7 +227,6 @@ Leaf node actually holds the indexed column value.
 | 1      | e6       |
 | 5      | e7       |
 3 order b tree will look like, for Emp ID to be indexed column
-
 ```mermaid
 block-beta
 columns 16
@@ -273,15 +249,13 @@ n5 --> n13
 ```
 
 > [!warning]
-> The bottom of the B tree contains the indexed data, the intermediary nodes contain stale data used for b tree construction that is why the indexed node are duplicated intentionally at the leaf level, the intermediary nodes are just for fast searching they will not be updated or deleted as with the data, the leaf node is only updated or deleted
+The bottom of the B tree contains the indexed data, the intermediary nodes contain stale data used for b tree construction that is why the indexed node are duplicated intentionally at the leaf level, the intermediary nodes are just for fast searching they will not be updated or deleted as with the data, the leaf node is only updated or deleted
 
 # Type of Indexing
-
 1. Clustered indexing
 2. Non Clustered indexing
 
 ## Clustered Indexing
-
 Order of rows inside the data pages. match with the order of the index
 
 | Emp ID | Name | Address |
@@ -298,7 +272,6 @@ Let Emp ID be the primary key and put index over emp id
 | 2           |
 | 4           |
 | 5           |
-
 ```mermaid
 block-beta
 columns 4
@@ -312,16 +285,11 @@ block offset:4
  
 end
 ```
-
 ---
-
 # Related
-
 [[Transaction Handling in Distributed systems|transaction]]
 [[SQL vs NoSQL]]
 
 ---
-
 # References / Sources
-
-![Yt Video](https://www.youtube.com/watch?v=6ZquiVH8AGU\&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7\&index=21\&t=142s)
+![Yt Video](https://www.youtube.com/watch?v=6ZquiVH8AGU&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=21&t=142s)

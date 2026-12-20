@@ -18,9 +18,8 @@ type: permanent
 ---
 
 # GCD, LCM - Definitions
-
-$gcd(a, b) = max \{ d > 0: d \mid a \ \cap \ d\mid b \}$
-$lcm(a, b) = min \{m > 0: a \mid m \ \cap \ b \mid m \}$
+$$gcd(a, b) = max \{ d > 0: d \mid a \ \cap \ d\mid b \}$$
+$$lcm(a, b) = min \{m > 0: a \mid m \ \cap \ b \mid m \}$$
 **Properties**
 
 | Property          | Definition                                     |
@@ -35,20 +34,14 @@ $lcm(a, b) = min \{m > 0: a \mid m \ \cap \ b \mid m \}$
 | Euclid Algoritm   | $g_{a,b} = g_{a, a\%b}$                        |
 
 > [!Important] LCM
-> $lcm(a,b) = \frac{a}{gcd(a,b)}.b$
-
+> $$lcm(a,b) = \frac{a}{gcd(a,b)}.b$$
 # Bezout’s Identity
-
-$ax+by = g_{a,b}$
+$$ax+by = g_{a,b}$$
 Then $(x, y)$ are called Bezout’s coefficient and are computed using extended euclidian algoritm
-
 # Linear Diaphotime Equation
-
-$ax + by = c \ \cap \ g \mid c \implies \exists (x, y) \text{ satisfying the equation given as}$
-$(x, y) = \left( x_{0}+\frac{b}{g}t, y_{0}-\frac{a}{g}t \right)$
+$$ax + by = c \ \cap \ g \mid c \implies \exists (x, y) \text{ satisfying the equation given as}$$
+$$(x, y) = \left( x_{0}+\frac{b}{g}t, y_{0}-\frac{a}{g}t \right)$$
 where $x_{0}, y_{0}$ are Bezout’s coefficients.
-
 # GCD using prime factorization
-
-$gcd(a, b) = \prod p^{min(\alpha_{p}, \beta_{p})}$
-$lcm(a, b) = \prod p^{max(\alpha_{p}, \beta_{p})}$
+$$gcd(a, b) = \prod p^{min(\alpha_{p}, \beta_{p})}$$
+$$lcm(a, b) = \prod p^{max(\alpha_{p}, \beta_{p})}$$

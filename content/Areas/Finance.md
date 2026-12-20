@@ -13,18 +13,15 @@ priority: 2
 ---
 
 # Overview
-
-- \[Name::Finance]
-- \[Description::To Manage My Finances]
+- [Name::Finance]
+- [Description::To Manage My Finances]
 
 # Goals / Outcomes
 
 **Purpose (Primary Goal)**
-
 > To Be successful in life.
 
 **Sub Goal**
-
 - [ ] {{GOAL1}}
 - [ ] {{GOAL2}}
 - [ ] {{GOAL3}}
@@ -34,11 +31,10 @@ priority: 2
 | Metric | Type | Current | Target | Cadence |
 | ------ | ---- | ------- | ------ | ------- |
 |        |      |         |        |         |
-
 # Budget
 
 # Projects
-
 | File                                   | status | priority |
 | -------------------------------------- | ------ | -------- |
+| [[Projects/Trading.md\|Trading]]       | active | 2        |
 | [[Projects/Investment.md\|Investment]] | active | 3        |

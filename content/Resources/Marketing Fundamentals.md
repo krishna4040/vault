@@ -18,32 +18,24 @@ type: literature
 ---
 
 # Marketing
-
 The action or business of promoting and selling products or services, including product understanding / market research and advertising.
 Tool or Medium for Marketing is Digital Marketing.
 
 # Digital Marketing
-
 - **Strategic Implementation**: Finding your target group
 - **Technical Implementation**: Defining Google Ads Conversion
-
 # Marketing Concept
-
 1. Product Differentiation
 2. Quality Differentiation → Apple
 3. Price Differentiation → PW
-
 # 7Ps of Marketing (Pillars Of Marketing)
 
 ## Product
-
 1. Product
 2. Price
 3. Place
 4. Promotion
-
 ## Service
-
 1. Product
 2. Price
 3. Place
@@ -51,9 +43,7 @@ Tool or Medium for Marketing is Digital Marketing.
 5. People
 6. Process
 7. Physical Evidence
-
 # SWOT Analysis / Metrics
-
 ```mermaid
 flowchart TD
 swot --> strength & weekness & opportunities & threats
@@ -61,7 +51,7 @@ strength & weekness --> internal
 opportunities & threats --> external
 ```
 
-$$$Swot = \begin{bmatrix}
+$$Swot = \begin{bmatrix}
 S & W \\
 O & T
 \end{bmatrix}$$
@@ -248,4 +238,3 @@ Brands want to insert themselves into the daily conversations of their users and
 - Don’t use if it is not aligned with your overall marketing strategy.
 
 # Surrogate Advertising
-$$$

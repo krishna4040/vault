@@ -33,9 +33,7 @@ sequenceDiagram
     Bob->>Bob: Verify Signature (Using Alice's Public Key)
     Bob-->>Bob: If Valid → Confirm Alice Sent It
 ```
-
 ---
-
 # Connected Ideas
 
 [[Digital Signature VS Assymetric Encryption]]

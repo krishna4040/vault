@@ -21,28 +21,22 @@ type: literature
 ---
 
 # Function of n variables
-
 Let S is a subset of Rn. A real valued function f on S is a rule that assigns a real number w to every element of S given as
-$w = f(x_{1},x_{2},\dots ,x_{n}) \forall(x_{1},x_{2},\dots x_{n})\epsilon S$
-so x1,x2,...,xn are called _Independent variables_ and w is called _dependent variable_
+$$w = f(x_{1},x_{2},\dots ,x_{n}) \forall(x_{1},x_{2},\dots x_{n})\epsilon S$$
+so x1,x2,...,xn are called *Independent variables* and w is called *dependent variable*
 
 **Domain**
 **Codomain**
 **Range**
-
 # Partial Derivatives
-
 Consider a function of n variables. Then, the partial derivative of f wrt an independent variable xi for any i is given as
-$f_{x_{i}}=\frac{\delta f}{\delta x_{i}}=\lim_{ \Delta x_{i} \to 0 } \frac{f(x_{1},x_{2},\dots,x_{i}+\Delta x_{i},\dots,x_{n})-f(x_{1},x_{2},\dots x_{n})}{\Delta x_{i}} $
-
+$$f_{x_{i}}=\frac{\delta f}{\delta x_{i}}=\lim_{ \Delta x_{i} \to 0 } \frac{f(x_{1},x_{2},\dots,x_{i}+\Delta x_{i},\dots,x_{n})-f(x_{1},x_{2},\dots x_{n})}{\Delta x_{i}} $$
 # Gradient
-
-The single most important concept from calculus in the context of ML is _gradient_. Gradient generalize derivatives to scalar functions of several variables
+The single most important concept from calculus in the context of ML is *gradient*. Gradient generalize derivatives to scalar functions of several variables
 
 **Definition**
 The gradient of a function f:Rn->R, is given as
-
-$$$\nabla f=\begin{bmatrix}
+$$\nabla f=\begin{bmatrix}
 \frac{\delta f}{\delta x_{1}} & \frac{\delta f}{x_{2}} & \dots & \frac{\delta f}{\delta x_{n}}
 \end{bmatrix}^{T}$$
 i.e.
@@ -71,26 +65,23 @@ or grad of f is in the direction of *steepest ascent* from x and -ve of grad of 
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                  | created        |
-| ------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Basic Concepts of Calculus-IV.md\|Basic Concepts of Calculus-IV]]         | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-V.md\|Basic Concepts of Calculus-V]]           | April 10, 2025 |
-| [[Resources/Convex Sets and Functions.md\|Convex Sets and Functions]]                 | April 10, 2025 |
-| [[Resources/Properties of convex functions-I.md\|Properties of convex functions-I]]   | April 10, 2025 |
-| [[Resources/Properties of Convex functions-II.md\|Properties of Convex functions-II]] | April 15, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                              | created        |
-| ----------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Basic Concepts of Calculus-II.md\|Basic Concepts of Calculus-II]]                                     | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-I.md\|Basic Concepts of Calculus-I]]                                       | April 09, 2025 |
-| [[Resources/Minimal Polynomial and Jordan Canonical Form-II.md\|Minimal Polynomial and Jordan Canonical Form-II]] | April 09, 2025 |
-| [[Resources/Minimal Polynomial and Jordan Canonical Form-I.md\|Minimal Polynomial and Jordan Canonical Form-I]]   | April 08, 2025 |
-| [[Resources/Polar Decomposition.md\|Polar Decomposition]]                                                         | April 08, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=1lmZIAN2vb0&list=PLLy_2iUCG87D1CXFxE-SxCFZUiJzQ3IvE&index=34)
-$$$

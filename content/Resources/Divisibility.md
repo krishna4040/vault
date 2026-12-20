@@ -18,8 +18,7 @@ type: permanent
 ---
 
 # Divisibility (Definition)
-
-$b \mid a \implies \exists k \in \mathbb{Z}: a = bk$
+$$b \mid a \implies \exists k \in \mathbb{Z}: a = bk$$
 
 | Property      | Definition                                        |
 | ------------- | ------------------------------------------------- |
@@ -31,7 +30,6 @@ $b \mid a \implies \exists k \in \mathbb{Z}: a = bk$
 | Congruence    | $a \mid b \implies b \equiv 0 \% a$               |
 | identity      | $1 \mid a$                                        |
 | Divisor       | $d \mid a \cap d \mid b \implies d \mid ax + by$  |
-
 # Factors and Multiples
 
 ```tabs
@@ -41,43 +39,33 @@ $$\exists d \mid n \implies \text{d is factor / divisor of n}$$
 tab: Multiple
 $$\forall n \ \exists \ kn \text{ multiples}$$
 ```
-
 ## Factor Pair
-
-$\forall d \text{ of n, } \frac{n}{d} \text{ is a pair}$
+$$\forall d \text{ of n, } \frac{n}{d} \text{ is a pair}$$
 **Factor Enumeration**
 It is a time optimization strategy to reduce search from `n` to $\sqrt{ n }$ It states that,
-$\forall d \leq \sqrt{ n }, \ \frac{n}{d} \text{ can be determined}$
-
+$$\forall d \leq \sqrt{ n }, \ \frac{n}{d} \text{ can be determined}$$
 # Prime Numbers
-
-$P = \{ n \in \mathbb{N}: n > 1 \cap \forall d \in \mathbb{N}, d \mid n \implies (d = 1 \cup d = n) \}$
+$$P = \{ n \in \mathbb{N}: n > 1 \cap \forall d \in \mathbb{N}, d \mid n \implies (d = 1 \cup d = n) \}$$
 **Properties**
-
 - `0` and `1` are Neither prime nor composite
 - `2` is the smallest only even prime
 - There are $\infty$ Primes
 - $\forall p > 3: 6k\pm 1$
-
 ## Primality Test
-
 # Composite Numbers
-
-$C = \{ n \in N : n > 1 \cap \exists d \in \mathbb{N}, 1 < d < n \ \cap d \mid n \}$
+$$C = \{ n \in N : n > 1 \cap \exists d \in \mathbb{N}, 1 < d < n \ \cap d \mid n \}$$
 
 > [!NOTE] Interpretation
 > It states that there exists a divisor of n strictly between 1 and n excluding those
 
-$n = ab$
-
+$$n = ab$$
 - $a = p_{1}, b = p_{2} \implies \text{n is semiprime}$
 - $a = b \implies \text{n is perfect square}$
 
 ## Prime Factorization form of composite numbers
 
 Every Composite number can be written in the following form, this is known as prime factorization form:
-$n = p_{1}^{a_{1}}p_{2}^{a_{2}}\dots p_{k}^{a_{k}} = \prod_{i}p_{i}^{a_{i}}$
-
+$$n = p_{1}^{a_{1}}p_{2}^{a_{2}}\dots p_{k}^{a_{k}} = \prod_{i}p_{i}^{a_{i}}$$
 - $\forall a_{i} = 1 \implies \text{n is square free number}$
 - $\forall a_{i} > 2 \implies \text{n is powerful number}$
 - Total Distinct Prime Divisors = `k`
@@ -104,7 +92,6 @@ n^{\tau(n)-1/2}.\sqrt{ n } & n = k^{2}
 \end{cases}$$
 - $n = p \implies P_{n} = p$
 ```
-
 Some other details that can be obtained from this form are:
 
 ```tabs
@@ -124,13 +111,11 @@ $$
 \end{cases}
 $$
 ```
-
 ### Dirichlet Convulation
 
-> All the above properties can be defined using this convulation
+>All the above properties can be defined using this convulation
 
-$f * g (n) = \sum_{d\mid n}f(d)g\left( \frac{n}{d} \right)$
-
+$$f * g (n) = \sum_{d\mid n}f(d)g\left( \frac{n}{d} \right)$$
 - $1(n) = 1, id(n) = n$
 - $\tau = 1 * 1 = \sum_{d\mid n}1 = \tau(n)$
 - $\sigma = id*1 = \sum_{d\mid n}d = \sigma(n)$

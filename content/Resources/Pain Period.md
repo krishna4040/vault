@@ -9,7 +9,8 @@ order: 3
 ---
 
 But opening yourself up to vulnerability, training yourself to become comfortable with your emotions, with your faults, and with expressing yourself without inhibitions doesn’t happen overnight. This entire book can be viewed as a how-to guide for vulnerability. But it’s a process, and at times, a grueling one.
-When undertaking any emotional shift or change in behavior, there’s going to be an initial “pain period.”
+When undertaking any emotional shift or change in behavior, there’s going to be an initial “pain period.” 
+
 
 ---
 

@@ -15,7 +15,6 @@ type: fleeting
 ---
 
 # What I found
-
 `Goodhart's` law: "When a measure becomes a target, it ceases to be a good measure."
 
 # Why I liked it

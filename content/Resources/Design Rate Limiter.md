@@ -16,8 +16,8 @@ cover:
 type: literature
 ---
 
-## Problem
 
+## Problem
 ```mermaid
 flowchart LR
 	user
@@ -29,11 +29,8 @@ flowchart LR
 	attacker --> server
 	user -->|❌| server
 ```
-
 ---
-
 ## Rate limiting algorithms
-
 1. Token Bucket
 2. Leaking Bucket
 3. Fixed window counter

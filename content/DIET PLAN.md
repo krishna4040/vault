@@ -1,3 +1,10 @@
+---
+publish: true
+created: 2026-10-15T16:16:14.538Z
+modified: 2026-10-15T16:16:14.538Z
+published: 2026-10-15T16:16:14.538Z
+---
+
 |                                     | MON                                     | TUE                                         | WED                                         | THU                                         | FRI                                         | SAT                                         | SUN     |
 | ----------------------------------- | --------------------------------------- | ------------------------------------------- | ------------------------------------------- | ------------------------------------------- | ------------------------------------------- | ------------------------------------------- | ------- |
 | Breakfast                           | Besan Chilla + curd                     | mixed sprouts chaat + Milk                  | bread + peanut butter + Milk                | Besan Chilla + curd                         | mixed sprouts chaat + Milk<br>              | Bread + peanut butter + Milk                | TBD     |

@@ -16,7 +16,7 @@ cover:
 type: literature
 ---
 
-# Load Balancer?
+# Load Balancer? 
 
 ```mermaid
 	flowchart LR
@@ -30,24 +30,16 @@ type: literature
 ```
 
 # Types of Load balancer
-
 ## 1. Network Level Load balancer (L4 balancer)
-
 It can read packets TCP port, UDP port, IP address of source and destination, based on this it routes or balance the request accordingly
 It is much more faster than Application Load balancer
-
 ## 2. Application Level Load Balancer (L7 balancer)
-
 It can take decision to distribute traffic based upon Header/ session/ cookies/ data. It can also perform caching. It is much more advanced
 
 ---
-
 # Load balancing Algorithms
-
 ## 1. Static Algorithms
-
 ### Round robin
-
 ```mermaid
 flowchart LR
 client1 --->|1| LB
@@ -58,19 +50,14 @@ client5 --->|5| LB
 LB --->|1,3,5| server1
 LB --->|2,4| server2
 ```
-
 #### Advantages
-
 - Very Easy to implement
 - Equal load balancing distribution
-
 #### Disadvantages
-
 - one server with high capacity and one with low will be treated as equal
 - chance that low capacity server will go down is high
 
 ### Weighted Round robin
-
 it tries to solve the drawback of round robin by giving wights to the server acc to resources
 
 ```mermaid
@@ -86,16 +73,12 @@ LB --->|4,8| server2 ~~~ w1
 ```
 
 #### Advantages
-
 - Low capacity server will get saved from receiving the large num of requests
 - easy to implement as weights are static, no dynamic computation
-
 #### Disadvantages
-
 - If requests have different processing time, it is possible that low capacity server might get high processing requests, and possible it might get exhausted soon
 
 ### IP HASH
-
 ```mermaid
 flowchart LR
 ip1@{shape: text, label: 192.278.10.4}
@@ -113,13 +96,10 @@ LB ~~~ hash
 ```
 
 #### Advantage
-
 - Good for use cases, where same client need to connect to same server
 - easy to implement
-
 #### Disadvantage
-
-- If client request is coming through **PROXY** then all the client will be assigned the same server which might create overload
+- If client request is coming through __PROXY__ then all the client will be assigned the same server which might create overload
 - cannot ensure equal distribution
 
 ```mermaid
@@ -141,9 +121,7 @@ LB ~~~ hash
 ```
 
 ## 2. Dynamic Algorithms
-
 ### Least connection
-
 ```mermaid
 flowchart LR
 rule@{shape: text, label: "Has Less Active Connection"}
@@ -155,18 +133,12 @@ LB ~~~ rule
 server1 ~~~ s1
 server2 ~~~ s2
 ```
-
 #### Advantages
-
 - dynamic, as it considers the load on each server, so chance of over burden of the server is less when each server has equal capacity
-
 #### Disadvantages
-
 - TCP connections can be active but possible have no traffic (requests)
 - unable to differenciate BW low capacity and high capacity server. chance that low capacity server will get over burdened.
-
 ### Weighted Least connection
-
 ```mermaid
 flowchart LR
 rule@{shape: text, label: "Calculate ratio of num if active connections to weights, server with min ration get the requests"}
@@ -182,7 +154,6 @@ server2 ~~~ s2 & w2
 ```
 
 ### Least response time
-
 ```mermaid
 flowchart LR
 rule@{shape: text, label: "pick server with min(active conn * Least TTFB) for equal follow round robin"}
@@ -196,15 +167,11 @@ LB ~~~ rule
 server1 ~~~ s1 & w1
 server2 ~~~ s2 & w2
 ```
+__TTFB__ -> Time to first byte i.e. time interval BW sending a request and receiving response from the server, it is computed dynamically
 
-**TTFB** -> Time to first byte i.e. time interval BW sending a request and receiving response from the server, it is computed dynamically
-
----
-
+ ---
 # Related
 
 ---
-
 # References / Sources
-
-![Yt Video](https://www.youtube.com/watch?v=vJYycNWAYZU\&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7\&index=18)
+![Yt Video](https://www.youtube.com/watch?v=vJYycNWAYZU&list=PL6W8uoQQ2c63W58rpNFDwdrBnq5G3EfT7&index=18)

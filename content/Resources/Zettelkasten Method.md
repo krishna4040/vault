@@ -17,11 +17,11 @@ type:
   - literature
 ---
 
+
 > [!info]
 > Zettelkasten is a german word for **slip box**
 
 ## Key principles
-
 - create atomic or short form notes
 - use unique identifiers to label notes
 - link notes
@@ -32,7 +32,6 @@ type:
 - Publish your notes turn into content
 
 ## Advantages
-
 - increase creative thinking
 - improve understanding of ideas
 - makes content creation easier

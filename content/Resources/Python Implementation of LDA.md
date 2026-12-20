@@ -27,8 +27,7 @@ type: literature
 | PCA is a type of unsupervised learning technique           | LDA is a supervised learning technique                                          |
 | It projects the data in the direction of maximum variation | It projects the data in a direction which providea max inter class seperability |
 | Can be used to reduce data up to any dimensions            | Can reduce data up to number of class 1 dimensions                              |
-
-# LDA ~ Python Implementation
+# LDA \~ Python Implementation
 
 ```python
 import numpy as np
@@ -50,36 +49,29 @@ plt.scatter(xr[:,0],xr)
 ```
 
 ---
-
 # Related
 
----
 
+---
 # Follow up
-
-```tabs
+`````tabs
 tab: Next Lectures
-| File                                                                                                                            | created        |
-| ------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Least Square Approximation and Minimum Normed Solution.md\|Least Square Approximation and Minimum Normed Solution]] | April 04, 2025 |
-| [[Resources/Linear and Multiple Regression-I.md\|Linear and Multiple Regression-I]]                                             | April 04, 2025 |
-| [[Resources/Gram Schmidt Process.md\|Gram Schmidt Process]]                                                                     | April 05, 2025 |
-| [[Resources/Polar Decomposition.md\|Polar Decomposition]]                                                                       | April 08, 2025 |
-| [[Resources/Minimal Polynomial and Jordan Canonical Form-I.md\|Minimal Polynomial and Jordan Canonical Form-I]]                 | April 08, 2025 |
-
-tab: Previous Lectures
-| File                                                                                | created        |
-| ----------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Linear Discriminant Analysis.md\|Linear Discriminant Analysis]]         | April 02, 2025 |
-| [[Resources/PCA  Derivation and Examples.md\|PCA  Derivation and Examples]]         | April 02, 2025 |
-| [[Resources/Principal Component Analysis - I.md\|Principal Component Analysis - I]] | April 02, 2025 |
-| [[Resources/Low Rank Approximations.md\|Low Rank Approximations]]                   | April 02, 2025 |
-| [[Resources/Singular Value Decomposition.md\|Singular Value Decomposition]]         | April 02, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
 ```
-
+tab: Previous Lectures
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
+`````
 ---
-
 # References
-
 ![](https://www.youtube.com/watch?v=EC7AalPAyLY)

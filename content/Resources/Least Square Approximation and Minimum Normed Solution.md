@@ -21,22 +21,19 @@ type: literature
 ---
 
 # System of Linear equations
-
-Consider a system of linear equations $AX=b$
-where A is of order mXn is _Cofficient matrix_, X belongs to Rn be unknown vector and b belongs to Rm is RHS then
-
-- if m >> n, then system is called _Overdetermined system_, number of observations is more than number of unknown variables
-- if m << n, then the system is called _Underdetermined system_, number of observations is less than number of unknown variables
+Consider a system of linear equations $$AX=b$$
+where A is of order mXn is *Cofficient matrix*, X belongs to Rn be unknown vector and b belongs to Rm is RHS then
+- if m >> n, then system is called *Overdetermined system*, number of observations is more than number of unknown variables
+- if m << n, then the system is called *Underdetermined system*, number of observations is less than number of unknown variables
 
 **Overdetermined systems**
-$x_{1}+2x_{2}=5$
-$x_{1}-x_{2}=1$
-$3x_{1}+4x_{2}=1$
-$x_{1}+5x_{2}=9$
+$$x_{1}+2x_{2}=5$$
+$$x_{1}-x_{2}=1$$
+$$3x_{1}+4x_{2}=1$$
+$$x_{1}+5x_{2}=9$$
 m = 4, n = 2, exact solution is difficut to find, so we look for Approximate solution
 Matrix form is given as,
-
-$$$A = \begin{bmatrix}
+$$A = \begin{bmatrix}
 1 & 2 \\
 1 & -1 \\
 3 & 4 \\
@@ -110,25 +107,22 @@ $$A^{+}=A^{T}(AA^{T})^{-1}$$
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                              | created        |
-| ----------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Linear and Multiple Regression-I.md\|Linear and Multiple Regression-I]]                               | April 04, 2025 |
-| [[Resources/Gram Schmidt Process.md\|Gram Schmidt Process]]                                                       | April 05, 2025 |
-| [[Resources/Polar Decomposition.md\|Polar Decomposition]]                                                         | April 08, 2025 |
-| [[Resources/Minimal Polynomial and Jordan Canonical Form-I.md\|Minimal Polynomial and Jordan Canonical Form-I]]   | April 08, 2025 |
-| [[Resources/Minimal Polynomial and Jordan Canonical Form-II.md\|Minimal Polynomial and Jordan Canonical Form-II]] | April 09, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                | created        |
-| ----------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Linear Discriminant Analysis.md\|Linear Discriminant Analysis]]         | April 02, 2025 |
-| [[Resources/PCA  Derivation and Examples.md\|PCA  Derivation and Examples]]         | April 02, 2025 |
-| [[Resources/Principal Component Analysis - I.md\|Principal Component Analysis - I]] | April 02, 2025 |
-| [[Resources/Low Rank Approximations.md\|Low Rank Approximations]]                   | April 02, 2025 |
-| [[Resources/Singular Value Decomposition.md\|Singular Value Decomposition]]         | April 02, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 ---
 # References
 ![](https://www.youtube.com/watch?v=0Dg_yvVgmQo)  
-$$$

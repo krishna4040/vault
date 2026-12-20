@@ -20,39 +20,32 @@ type: literature
 ---
 
 # Learning Weights FNN
-
 **Modified [[Learning Parameters Gradient Descent|GD]]**
 ![[System/Assets/Pasted image 20250422031433.png]]
 For FNN we have $\theta=[W_{1},W_{2},\dots,b_{1},b_{2},\dots]$
 ![[System/Assets/Pasted image 20250422031802.png]]
 
 ---
-
 # Follow up
-
-```tabs
+`````tabs
 tab: Next Lectures
-| File                                                                                      | created        |
-| ----------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Output functions and Loss functions.md\|Output functions and Loss functions]] | April 22, 2025 |
-| [[Resources/Backpropagation (Intuition).md\|Backpropagation (Intuition)]]                 | April 23, 2025 |
-| [[Resources/Backpropagation Computing Gradients.md\|Backpropagation Computing Gradients]] | April 23, 2025 |
-| [[Resources/Backpropagation Pseudo code.md\|Backpropagation Pseudo code]]                 | April 23, 2025 |
-| [[Resources/Contours Maps.md\|Contours Maps]]                                             | April 23, 2025 |
-
-tab: Previous Lectures
-| File                                                                                                                                                      | created        |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Feedforward Neural Networks (a.k.a multilayered network of neurons).md\|Feedforward Neural Networks (a.k.a multilayered network of neurons)]] | April 22, 2025 |
-| [[Resources/Representation Power of Multilayer Network of Sigmoid Neurons.md\|Representation Power of Multilayer Network of Sigmoid Neurons]]             | April 21, 2025 |
-| [[Resources/Learning Parameters Gradient Descent.md\|Learning Parameters Gradient Descent]]                                                               | April 21, 2025 |
-| [[Resources/Learning Parameters (Infeasible) guess work.md\|Learning Parameters (Infeasible) guess work]]                                                 | April 21, 2025 |
-| [[Resources/A typical Supervised Machine Learning Setup.md\|A typical Supervised Machine Learning Setup]]                                                 | April 21, 2025 |
-
+```dataview
+TABLE created
+FROM #DL
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
 ```
+tab: Previous Lectures
+```dataview
+TABLE created
+FROM #DL
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
+`````
 
 ---
-
 # References
-
-![](https://www.youtube.com/watch?v=4gm4sXPndUY\&list=PLEAYkSg4uSQ1r-2XrJ_GBzzS6I-f8yfRU\&index=26)
+![](https://www.youtube.com/watch?v=4gm4sXPndUY&list=PLEAYkSg4uSQ1r-2XrJ_GBzzS6I-f8yfRU&index=26)

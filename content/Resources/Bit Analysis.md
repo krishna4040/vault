@@ -25,12 +25,10 @@ type: permanent
 | $2^{k}\mid n$              | lowset k bits of n are 0                 |         |
 | $2^{w}-1-2^{k}$            | one 0 at kth position, aka dense numbers |         |
 | $(AA)_{16} \mid (55)_{16}$ | alternating bits                         |         |
-
 > [!tldr] Trick
 > for calculating value of binary representation, break into power of 2’s
 
 **MSB / LSB Significance**
-
 - `LSB` Signifies parity, $n\&1$ is used to check odd numbers.
 - `MSB` Signifies sign under signed integers interpretation.
 
@@ -46,17 +44,13 @@ $$
 | ------------------------ | ---------------------------------- | --------------------------------------- |
 | Naive approach           | Count number of set bits           | $O(d)$                                  |
 | Brian Kernigham’s Method | $n\&n-1$ clears right most setbit  | $O(S)$ where is S is sparsity of number |
-| Built in methods         | std::popcount, \_\_builtin\_popcount, |                                         |
+| Built in methods         | std::popcount, __builtin_popcount, |                                         |
 Applications:
-
 ## Power of 2’s
-
 $$
 n > 0 \ \cap \ (n\&(n-1)) = 0
 $$
-
 ## Hamming Distance
-
 $$
 d_{H}(a,b)=popcount(a\oplus b)
 $$

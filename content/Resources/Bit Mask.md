@@ -17,12 +17,9 @@ type: permanent
 ---
 
 # Bit Positions
-
 > Bit position starts from zero
-> $b_{k}\dots b_{3}b_{2}b_{1}b_{0}$
-
+$$b_{k}\dots b_{3}b_{2}b_{1}b_{0}$$
 # Bit Mask
-
 Bit mask is defined using $M=1<<k$ so there are four fundamental operations that can be performed using this mask.
 
 | Operation      | Expression              |
@@ -33,8 +30,7 @@ Bit mask is defined using $M=1<<k$ so there are four fundamental operations that
 | Toggle bit `k` | `x ^= M`                |
 
 Some Variations Include
-
-````tabs
+`````tabs
 tab: Get Lower k bits
 use Mask $2^{k}-1$, so
 ```cpp
@@ -46,4 +42,4 @@ use Mask $((1 << (r-l+1))-1)<<l$
 ```cpp
 int bits = (x >> l) & mask;
 ```
-````
+`````

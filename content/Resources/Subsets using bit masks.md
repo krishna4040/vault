@@ -17,7 +17,6 @@ type: permanent
 ---
 
 # Core Idea
-
 A bitmask represents a subset by using the bits of an integer to indicate which element is selected.
 
 suppose we have a set: $A=\{ a,b,c \}$, Assign one bit to each element
@@ -29,11 +28,10 @@ suppose we have a set: $A=\{ a,b,c \}$, Assign one bit to each element
 | 2            | c       | include c            |
 
 For Mask `101` means following:
-
 - Bit 0 is on → include a
 - Bit 1 is off → exclude b
-- Bit 2 is on → include c
-  means `101` represents the subset $\{ a,c \}$
+- Bit 2 is on → include c 
+means `101` represents the subset $\{ a,c \}$
 
 | Mask | Subset        |
 | ---- | ------------- |
@@ -45,7 +43,6 @@ For Mask `101` means following:
 | 101  | $\{ a,c \}$   |
 | 110  | $\{ b,c \}$   |
 | 111  | $\{ a,b,c \}$ |
-
 # Algorithm
 
 1. A set with n elements have a total of $2^{n}$ subsets, so to represent all subsets of a set using bits we need mask of width $w_{M}=n$
@@ -77,20 +74,18 @@ vector<pair<vector<int>, int>> subset(vector<int> &a) {
 
 > [!info] Variation
 > Subset of size k can be found by considering mask where
->
 > $$
 > popcount(mask)=k
 > $$
 
 # Enumerating submasks
-
 If a mask is give as M has k set bits or popcount of M is k, then submasks corresponding to mask M are $2^{k}$
 
 Submasks, the unset bit in mask M remains in place and then all combination of remaining set bits are the associated submasks of mask M
 
 # Array Patterns
-
 Starting from Mask M = 0, we can form desired subsets using following operations:
+
 
 | operation                                      | syntax                   |
 | ---------------------------------------------- | ------------------------ |

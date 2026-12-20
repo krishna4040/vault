@@ -20,13 +20,11 @@ type: literature
 ---
 
 # Gradient Descent
-
 We start from random weights $\theta=[w, b]$ move in the direction where the loss function decreases $\Delta\theta=[\Delta w,\Delta b]$ by a small amount $\eta$ known as the learning rate
-$\theta_{new}=\theta+\eta.\Delta\theta$
+$$\theta_{new}=\theta+\eta.\Delta\theta$$
 ![[System/Assets/Pasted image 20250421154113.png]]
-What is $\Delta\theta$ or the right direction of change, it is negative $\nabla \mathcal{L}(w,b)$ or negetive direction of gradient of Loss function
-
-$$$\theta_{t+1}=\theta_{t}+\eta(-\nabla \mathcal{L}(\theta)) \implies \begin{bmatrix}
+What is $\Delta\theta$ or the right direction of change, it is negative $\nabla \mathcal{L}(w,b)$ or negetive direction of gradient of Loss function 
+$$\theta_{t+1}=\theta_{t}+\eta(-\nabla \mathcal{L}(\theta)) \implies \begin{bmatrix}
 w_{t+1} \\
 b_{t+1}
 \end{bmatrix}=\begin{bmatrix}
@@ -78,26 +76,23 @@ def gradient_descent():
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                                                                      | created        |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Representation Power of Multilayer Network of Sigmoid Neurons.md\|Representation Power of Multilayer Network of Sigmoid Neurons]]             | April 21, 2025 |
-| [[Resources/Feedforward Neural Networks (a.k.a multilayered network of neurons).md\|Feedforward Neural Networks (a.k.a multilayered network of neurons)]] | April 22, 2025 |
-| [[Resources/Learning Paramters of Feedforward Neural Networks (Intuition).md\|Learning Paramters of Feedforward Neural Networks (Intuition)]]             | April 22, 2025 |
-| [[Resources/Output functions and Loss functions.md\|Output functions and Loss functions]]                                                                 | April 22, 2025 |
-| [[Resources/Backpropagation (Intuition).md\|Backpropagation (Intuition)]]                                                                                 | April 23, 2025 |
-
+```dataview
+TABLE created
+FROM #DL
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                                | created        |
-| ------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Learning Parameters (Infeasible) guess work.md\|Learning Parameters (Infeasible) guess work]]           | April 21, 2025 |
-| [[Resources/A typical Supervised Machine Learning Setup.md\|A typical Supervised Machine Learning Setup]]           | April 21, 2025 |
-| [[Resources/Sigmoid Neuron.md\|Sigmoid Neuron]]                                                                     | April 21, 2025 |
-| [[Resources/Representation Power of a Network of Perceptrons.md\|Representation Power of a Network of Perceptrons]] | April 19, 2025 |
-| [[Resources/Linearly Separable Boolean Functions.md\|Linearly Separable Boolean Functions]]                         | April 19, 2025 |
-
+```dataview
+TABLE created
+FROM #DL
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=giZD8yzXEZ4&list=PLyqSpQzTE6M9gCgajvQbc68Hk_JKGBAYT&index=23)
-$$$

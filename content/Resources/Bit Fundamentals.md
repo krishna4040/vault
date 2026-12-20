@@ -18,14 +18,12 @@ type: permanent
 ---
 
 # Number System
-
 1. **Positional Number system**: where a character position determines its value, example: Binary, Octal, Decimal, Hexadecimal
 2. **Non Positional Number system**: where a character position has no effect on value of number, example: Roman number system
 
 ## Positional Number system
 
 # Bitwise operators
-
 ```mermaid
 flowchart TD
 A --> B & C
@@ -43,10 +41,9 @@ H["<<"]
 I[">>"]
 J["~"]
 ```
-
 ## Truth Table
 
-| a   | b   | a | b | a & b | a ^ b |
+| a   | b   | a \| b | a & b | a ^ b |
 | --- | --- | ------ | ----- | ----- |
 | 0   | 0   | 0      | 0     | 0     |
 | 0   | 1   | 1      | 0     | 1     |
@@ -83,7 +80,6 @@ tab: Shift
 5. $(x >> a) >> b = x >> (a+b)$
 6. $(x << k) >> k \neq x$
 ```
-
 ## Working of Shift Operators
 
 > Shift operators use a 0-fill / sign-fill and discard mechanism on numbers
@@ -92,7 +88,6 @@ tab: Shift
 > Shifting is not cyclic
 
 Below is the first principles for shifting
-
 ```tabs
 tab: Left shift
 1. bits move left
@@ -108,16 +103,12 @@ tab: Right shift
    a. right k bits are discarded
    b. left side gets k-1 0's and msb remains unchanged
 ```
-
 **Cyclic Rotation**
-
 1. $ROL(x, k)=(x\ll k) \mid (x \gg(w-k))$
 2. $ROR(x,k)=(x\gg k)\mid(x\ll(w-k))$
-
 # Integer width, Representation and Complements
-
 An Integer with arbitrary width `w` is represented as
-$b_{w}\dots b_{2}b_{1}b_{0}$
+$$b_{w}\dots b_{2}b_{1}b_{0}$$
 so total number values this width can represent is $2^{w}$ irrespective of Interpretation.
 That is equivalent to placing 2 types of things at w places, here its 0 and 1 at w places.
 
@@ -135,13 +126,10 @@ Common width and integer range
 | 2   | $[0,3]$        | $[-2, 1]$    |
 | 3   | $[0,7]$        | $[-4,3]$     |
 | 4   | $[0,15]$       | $[-8,7]$     |
-
 > [!warning]
->
 > $$
 > w\neq Radix\neq \text{Bits per digit}
 > $$
->
 > - Bits Per digit = $\log_{2}(Radix)$
 > - $[w]_{binary}=\lceil  \frac{w}{Radix}  \rceil$
 > - w=3 can represent binary, complete octal numbers, hexadecimal upto 7

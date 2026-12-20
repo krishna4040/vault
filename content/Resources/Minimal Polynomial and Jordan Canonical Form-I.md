@@ -21,19 +21,17 @@ type: literature
 ---
 
 # Minimal Polynomial
-
 **Definition**
-For a matrix A of order n, the minimal polynomial m\_A(lam) is a unique monic polynomial of minimal degree such that
+For a matrix A of order n, the minimal polynomial m_A(lam) is a unique monic polynomial of minimal degree such that 
 
-$m_{A}(A)=0$
-We can say that if for any polynomial f(lam), we have f(A)=0, if and only if
+$$m_{A}(A)=0$$
+We can say that if for any polynomial f(lam), we have f(A)=0, if and only if 
 
-$f(\lambda)=m_{A}(\lambda).q(\lambda)$
+$$f(\lambda)=m_{A}(\lambda).q(\lambda)$$
 for a polynomial q(lam)
 
 **Example**
-
-$$$A=\begin{bmatrix}
+$$A=\begin{bmatrix}
 2 & 0 \\
 0 & 2
 \end{bmatrix} \implies A-2I=0\implies m_{A}(\lambda)=\lambda-2$$
@@ -134,26 +132,23 @@ $$J = [J_{3}^{1}] = \begin{bmatrix}
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                              | created        |
-| ----------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Minimal Polynomial and Jordan Canonical Form-II.md\|Minimal Polynomial and Jordan Canonical Form-II]] | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-I.md\|Basic Concepts of Calculus-I]]                                       | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-II.md\|Basic Concepts of Calculus-II]]                                     | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-III.md\|Basic Concepts of Calculus-III]]                                   | April 09, 2025 |
-| [[Resources/Basic Concepts of Calculus-IV.md\|Basic Concepts of Calculus-IV]]                                     | April 09, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                                            | created        |
-| ------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Polar Decomposition.md\|Polar Decomposition]]                                                                       | April 08, 2025 |
-| [[Resources/Gram Schmidt Process.md\|Gram Schmidt Process]]                                                                     | April 05, 2025 |
-| [[Resources/Linear and Multiple Regression-I.md\|Linear and Multiple Regression-I]]                                             | April 04, 2025 |
-| [[Resources/Least Square Approximation and Minimum Normed Solution.md\|Least Square Approximation and Minimum Normed Solution]] | April 04, 2025 |
-| [[Resources/Linear Discriminant Analysis.md\|Linear Discriminant Analysis]]                                                     | April 02, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=Glp2KqYDmdY&list=PLLy_2iUCG87D1CXFxE-SxCFZUiJzQ3IvE&index=30)
-$$$

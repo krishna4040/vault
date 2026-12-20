@@ -20,14 +20,10 @@ type: literature
 ---
 
 # Vector
-
 A vector is a mathematical object that encodes a length and direction
-
 # Vectors in N dimensional Real numbers
-
-$v = [v_{1},v_{2},\dots,v_{n}] \epsilon R^n$
-
-$$$v = \begin{vmatrix}
+$$v = [v_{1},v_{2},\dots,v_{n}] \epsilon R^n$$
+$$v = \begin{vmatrix}
 v_{1} \\
 v_{2} \\
 . \\
@@ -79,21 +75,23 @@ $$e_{k}=(\alpha_{1},\beta_{1})$$
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                            | created        |
-| --------------------------------------------------------------- | -------------- |
-| [[Resources/Matrix Algebra.md\|Matrix Algebra]]                 | March 30, 2025 |
-| [[Resources/Vector Space.md\|Vector Space]]                     | March 30, 2025 |
-| [[Resources/Vector Subspace.md\|Vector Subspace]]               | March 30, 2025 |
-| [[Resources/Basis and Dimension.md\|Basis and Dimension]]       | March 30, 2025 |
-| [[Resources/Linear Transformations.md\|Linear Transformations]] | March 30, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File | created |
-| ---- | ------- |
-
+```dataview
+TABLE created
+FROM #maths and #ML 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 ---
 # References
 
 ![](https://www.youtube.com/watch?v=Y1Gndz4sNeE)  
-$$$

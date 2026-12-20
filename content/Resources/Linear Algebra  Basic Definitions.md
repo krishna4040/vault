@@ -19,13 +19,10 @@ reference:
 type: literature
 ---
 
-# LA ~ Basics
-
+# LA \~ Basics
 # Basis
-
 [[Basis and Dimension]]
-
-$$$z=\alpha_{1}u_{1}+\alpha_{2}u_{2}+\dots+\alpha_{n}u_{n}\implies \begin{bmatrix}
+$$z=\alpha_{1}u_{1}+\alpha_{2}u_{2}+\dots+\alpha_{n}u_{n}\implies \begin{bmatrix}
 z_{1} \\
 z_{2} \\
 . \\
@@ -54,26 +51,23 @@ The eigenvectors of a square symmetric matrix are orthogonal
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                                        | created        |
-| --------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Eigenvalue Decompositon.md\|Eigenvalue Decompositon]]                                                           | April 24, 2025 |
-| [[Resources/Principal Component Analysis and its Interpretations.md\|Principal Component Analysis and its Interpretations]] | April 24, 2025 |
-| [[Resources/Regularization.md\|Regularization]]                                                                             | March 10, 2025 |
-| [[Resources/Vectorial Representation of Words.md\|Vectorial Representation of Words]]                                       | March 10, 2025 |
-| [[Resources/CNN.md\|CNN]]                                                                                                   | March 10, 2025 |
-
+```dataview
+TABLE created
+FROM #DL
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                        | created        |
-| ----------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Introduction To Eigenvalues and Eigenvectors.md\|Introduction To Eigenvalues and Eigenvectors]] | April 23, 2025 |
-| [[Resources/Stochastic And Mini-Batch Gradient Descent.md\|Stochastic And Mini-Batch Gradient Descent]]     | April 23, 2025 |
-| [[Resources/Momentum based Gradient Descent.md\|Momentum based Gradient Descent]]                           | April 23, 2025 |
-| [[Resources/Contours Maps.md\|Contours Maps]]                                                               | April 23, 2025 |
-| [[Resources/Backpropagation Pseudo code.md\|Backpropagation Pseudo code]]                                   | April 23, 2025 |
-
+```dataview
+TABLE created
+FROM #DL
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=FsWX2c7Q6Qg&list=PLEAYkSg4uSQ1r-2XrJ_GBzzS6I-f8yfRU&index=45)
-$$$

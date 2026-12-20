@@ -10,6 +10,5 @@ order: 2
 
 The degree to which you sacrifice/alter your own thoughts, feelings, and motivations for someone else.
 
----
-
+----
 # Connections

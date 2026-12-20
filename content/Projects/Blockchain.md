@@ -16,12 +16,10 @@ mode: Full Mode
 ---
 
 # Overview
-
-- \[Name::Blockchain]
-- \[Description::{{Description}}]
+- [Name::Blockchain]
+- [Description::{{Description}}]
 
 # Roadmap (Syllabus)
-
 Detailed Roadmap
 
 **Milestones**
@@ -35,11 +33,9 @@ Detailed Roadmap
 | API response    | Outcome | 100ms   | 10ms          | monthly |
 
 **Definition of Done**
-
 > When this project is considered complete?
 
 # Resources
-
 | File                                                              | author | created |
 | ----------------------------------------------------------------- | ------ | ------- |
-| [[Resources/Blockchain Intorduction.md\|Blockchain Intorduction]] | -     | -      |
+| [[Resources/Blockchain Intorduction.md\|Blockchain Intorduction]] | \-     | \-      |

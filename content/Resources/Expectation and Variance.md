@@ -22,10 +22,8 @@ type: literature
 ---
 
 # Expectation
-
 Expectation of a random variable X, denoted as $E[X]$ is the prob-weighted average of all its possible values. Formally, expectation of X is defined as
-
-$$$\mu=E[X]=\begin{cases}
+$$\mu=E[X]=\begin{cases}
 \sum_{x}xf(x); \text{X is discrete} \\
 \int_{-\infty}^{\infty} xf(x) \, dx; \text{X is continuous}
 \end{cases}$$
@@ -48,24 +46,23 @@ $$V[X]=E[X-E[X]]^{2}=E[X^{2}]-(E[X])^{2}$$
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                          | created        |
-| ------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Discrete probability distributions.md\|Discrete probability distributions]]                       | April 18, 2025 |
-| [[Resources/Continuous probability distributions.md\|Continuous probability distributions]]                   | April 18, 2025 |
-| [[Resources/Joint probability distribution and covariance.md\|Joint probability distribution and covariance]] | April 18, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                        | created        |
-| ------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Bayes' theorem and Random variables.md\|Bayes' theorem and Random variables]]   | April 18, 2025 |
-| [[Resources/Review on Probability.md\|Review on Probability]]                               | April 18, 2025 |
-| [[Resources/Newton's and Penalty function method.md\|Newton's and Penalty function method]] | April 17, 2025 |
-| [[Resources/Steepest Descent method.md\|Steepest Descent method]]                           | April 17, 2025 |
-| [[Resources/Constrained Optimization-II.md\|Constrained Optimization-II]]                   | April 17, 2025 |
-
+```dataview
+TABLE created
+FROM #maths and #ML
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=ucSB5QOTxU8&t=1278s)
-$$$

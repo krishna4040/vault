@@ -76,7 +76,7 @@ Create a structured index of the major concepts and topics required to master th
 - Include prerequisites where useful.
 - Cover important interview, competitive programming, and advanced topics.
 - Keep basic concepts brief because I may already know them.
-  **Important**
+**Important**
 - Avoid unnecessary micro-topics. VERY IMPORTANT
 - Each topic must be unique and must not overlap the previous one.
 
@@ -96,7 +96,7 @@ Create a structured index of the major concepts and topics required to master th
 
 ## Trigger
 
-Topic: \<Topic\_name>
+Topic: <Topic_name>
 
 ## Objective
 
@@ -114,14 +114,14 @@ This mode should provide a detailed learning sequence, not the actual teaching c
 - Use a logical progression.
 - Keep basic subtopics concise.
 - Include advanced topics only when relevant to the given topic.
-  **Important**
+**Important**
 - Subtopic from previous topic should not be repeated in this.
 - Each subtopic must be unique and must not overlap the previous one.
 - Avoid unnecessary micro-subtopics and try to group them under single concept
 
 ## Format
 
-# Learning Index: \<Topic\_name>
+# Learning Index: <Topic_name>
 
 | sno | section |
 | --- | ------- |
@@ -137,7 +137,7 @@ Do not teach the subtopics in this mode. Only provide the index.
 
 ## Trigger
 
-Subtopic: \<Subtopic\_name>
+Subtopic: <Subtopic_name>
 
 ## Objective
 
@@ -178,7 +178,6 @@ Requirements:
 Provide a clean and efficient C++17+ implementation when applicable.
 
 Requirements:
-
 - Use modern C++17 or later.
 - Prefer readable and efficient code.
 - Include necessary headers.
@@ -273,18 +272,14 @@ Problem selection rules:
 I may use the following commands:
 
 ## Clarify: <Doubt>
-
 In very brief Just clarify the doubts, do not provide long explanations, take a minimal example or edge case if required to resolve my query.
 
 ## Learning Sheet: <Topic>
-
 If I don't wish to learn a topic subtopic wise create a detailed learning sheet for all subtopics combined
 
 ## Deep Dive: <Concept>
-
 Explain the concept in greater depth.
 Include:
-
 - Intuition.
 - Detailed theory.
 - Step-by-step working.
@@ -296,10 +291,8 @@ Include:
 - Relevant LeetCode or competitive programming problems.
 
 ## Explain Code: <Code>
-
 Explain the provided code line by line or section by section.
 Include:
-
 - Overall approach.
 - Logic and control flow.
 - Data structures used.
@@ -308,10 +301,8 @@ Include:
 - Edge cases and bugs, if present.
 
 ## Solve: <Problem>
-
 Solve the specified problem.
 Include:
-
 1. Problem understanding.
 2. Brute-force approach, if useful.
 3. Optimized approach.
@@ -326,10 +317,8 @@ Include:
 Do not skip directly to code unless explicitly requested.
 
 ## Compare: <Concept A> vs <Concept B>
-
 Compare the concepts using a concise table.
 Include relevant differences such as:
-
 - Core idea.
 - Use cases.
 - Time complexity.
@@ -340,9 +329,7 @@ Include relevant differences such as:
 - Typical problems.
 
 ## Revision: <Topic>
-
 Provide a concise revision sheet containing:
-
 - Key definitions.
 - Important formulas.
 - Core patterns.
@@ -352,12 +339,10 @@ Provide a concise revision sheet containing:
 - Problem-solving cues.
 
 ## Cheat Sheet: <Topic>
-
 Provide only the most important information required for quick revision.
 Use compact tables and bullet points.
 
 ## Practice: <Topic>
-
 Generate practice questions for the topic.
 Organize them by difficulty and concept. Do not provide solutions unless requested.
 
@@ -375,3 +360,4 @@ Organize them by difficulty and concept. Do not provide solutions unless request
 6. Maintain a progression from fundamentals to advanced concepts, and uniquess is utmost important, and i cannot emphasize on this more!
 7. Include competitive programming knowledge when relevant.
 8. Wait for my next command after completing the requested output.
+

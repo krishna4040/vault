@@ -19,7 +19,6 @@ type: literature
 ---
 
 # PLA
-
 $$
 \begin{aligned}
 & P \leftarrow \textit{inputs with label } 1; \\
@@ -36,12 +35,10 @@ $$
 & \textbf{end}
 \end{aligned}
 $$
-
 Consider two vector $w=(w_{0},w_{1},\dots,w_{n})$ and $x=(x_{0},x_{1},\dots,x_{n})$ we have,
-$w^{T}x=\sum_{i=0}^{n}w_{i}.x_{i}$
+$$w^{T}x=\sum_{i=0}^{n}w_{i}.x_{i}$$
 We can thus rewrite the perceptron rule as
-
-$$$y=\begin{cases}
+$$y=\begin{cases}
 1 \text{ if } w^{T}x\geq 0 \\
 0 \text{ if } w^{T}x < 0
 \end{cases}$$
@@ -54,24 +51,23 @@ $$$y=\begin{cases}
 # Follow up
 `````tabs
 tab: Next Lectures
-| File                                                                                                                          | created        |
-| ----------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Proof of Convergence of Perceptron Learning Algorithm.md\|Proof of Convergence of Perceptron Learning Algorithm]] | April 19, 2025 |
-| [[Resources/Linearly Separable Boolean Functions.md\|Linearly Separable Boolean Functions]]                                   | April 19, 2025 |
-| [[Resources/Representation Power of a Network of Perceptrons.md\|Representation Power of a Network of Perceptrons]]           | April 19, 2025 |
-| [[Resources/Sigmoid Neuron.md\|Sigmoid Neuron]]                                                                               | April 21, 2025 |
-| [[Resources/A typical Supervised Machine Learning Setup.md\|A typical Supervised Machine Learning Setup]]                     | April 21, 2025 |
-
+```dataview
+TABLE created
+FROM #DL 
+where lecture > this.lecture
+SORT lecture ASC
+LIMIT 5
+```
 tab: Previous Lectures
-| File                                                                                                    | created        |
-| ------------------------------------------------------------------------------------------------------- | -------------- |
-| [[Resources/Perceptrons.md\|Perceptrons]]                                                               | April 19, 2025 |
-| [[Resources/McCulloch Pitts Neuron, Thresholding Logic.md\|McCulloch Pitts Neuron, Thresholding Logic]] | April 19, 2025 |
-| [[Resources/History Of DL.md\|History Of DL]]                                                           | April 15, 2025 |
-
+```dataview
+TABLE created
+FROM #DL 
+where lecture < this.lecture
+SORT lecture DESC
+LIMIT 5
+```
 `````
 
 ---
 # References
 ![](https://www.youtube.com/watch?v=VRcixOuG-TU)
-$$$
